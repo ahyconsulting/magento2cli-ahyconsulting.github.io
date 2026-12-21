@@ -2,212 +2,180 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adobe Commerce and Magento for merchants | Ahy Consulting</title>
-<meta name="description" content="Upgrades, Hyvä, B2B, integrations and migrations for Magento Open Source, Adobe Commerce and Adobe Commerce as a Cloud Service. On Magento since 2010.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adobe Commerce and Magento development for merchants | Ahy Consulting</title>
+<meta name="description" content="Adobe Commerce and Magento upgrades, Hyvä, B2B, integrations and migrations for merchants in the US, Europe and India. Delivery from Thane, India, sales from New Jersey, team on US mornings. On Magento since 2010.">
 <link rel="canonical" href="https://magento.ahyconsulting.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Run your Magento store like a business decision, not a tech project">
+<meta property="og:title" content="Adobe Commerce and Magento, for merchants">
 <meta property="og:description" content="Whichever Magento you run, you need to know what to keep, what to fix and what it will cost. Ahy has answered that for merchants since 2010.">
 <meta property="og:url" content="https://magento.ahyconsulting.com/">
 <meta property="og:image" content="https://magento.ahyconsulting.com/assets/img/mmph-stage.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16130f">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <style>
 :root{
-  --ink:#16130f; --ink-2:#2a251f; --paper:#faf7f2; --paper-2:#f1ebe1; --line:#e2d9cb;
-  --muted:#6b6258; --accent:#e8571b; --accent-dark:#b8400f; --accent-soft:#fde9de; --ok:#1f7a4d;
-  --max:1180px; --r:14px;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --ink:#1b1a17; --soft:#55524b; --line:#dcd8cf; --paper:#fbfaf7; --tint:#f2efe8;
+  --accent:#c2410c; --accent-ink:#9a3409;
+  --serif:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img,video{max-width:100%;height:auto;display:block}
-a{color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
-h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:800}
-h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:700}
-p{margin:0 0 1em}
-.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:14px}
-.lede{font-size:1.2rem;color:var(--muted);max-width:720px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--accent-dark)}
-.btn-ghost{border:2px solid currentColor}
-section{padding:96px 0}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:9}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;padding-bottom:76px}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--ink);text-underline-offset:3px}
+a:hover{color:var(--accent-ink)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0 0 .6em}
+h1{font-size:2.1rem;letter-spacing:-.01em}
+h2{font-size:1.55rem}
+h3{font-size:1.15rem}
+p,ul,ol{margin:0 0 1em}
+ul,ol{padding-left:1.2em}
+li{margin-bottom:.45em}
+.col{padding:0 20px;max-width:680px;margin:0 auto}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.small{font-size:.9rem;color:var(--soft)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
 
 /* header */
-.top{position:sticky;top:0;z-index:20;background:rgba(22,19,15,.92);backdrop-filter:blur(8px);color:#fff}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em}
-.brand span{color:var(--accent)}
-.top nav{display:flex;gap:26px;align-items:center;font-size:.95rem}
-.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1}
-.top .btn{padding:9px 18px}
-@media(max-width:860px){.top nav a:not(.btn){display:none}}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:680px;margin:0 auto}
+.brand{font-weight:700;text-decoration:none}
+.brand span{font-weight:400;color:var(--soft)}
+
+/* buttons */
+.btn{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 20px;border-radius:6px;font-size:1.05rem}
+.btn:hover{background:var(--accent-ink);color:#fff}
+.btn-note{text-align:center;margin-top:8px}
 
 /* hero */
-.hero{background:var(--ink);color:#fff;padding:72px 0 0;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end}
-.hero .lede{color:#cfc6ba}
-.hero .eyebrow{color:#ff8a57}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 40px}
-.hero-ctas .btn-ghost{color:#fff}
-.hero-facts{display:flex;flex-wrap:wrap;gap:12px 28px;padding:22px 0 56px;color:#cfc6ba;font-size:.95rem;border-top:1px solid #3a332b}
-.hero-facts b{color:#fff}
-.hero-photo{position:relative;border-radius:var(--r) var(--r) 0 0;overflow:hidden;aspect-ratio:4/4.3}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:52% 40%}
-.hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:.85rem;color:#e9e2d8}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-photo{aspect-ratio:16/11}}
+.hero{padding:20px 0 32px}
+.lede{font-size:1.15rem;color:var(--soft)}
+.hero-photo{margin:28px 0 0}
+.hero-photo img{width:100%}
+figcaption{font-size:.85rem;color:var(--soft);padding:8px 20px 0}
+.facts{list-style:none;padding:0;margin:22px 0 0;font-size:.95rem}
+.facts li{padding:9px 0;border-bottom:1px solid var(--line);margin:0}
+.facts li:first-child{border-top:1px solid var(--line)}
 
-/* signs */
-.signs{background:var(--paper)}
-.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.sign{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;font-size:1.02rem}
-.sign strong{display:block;margin-bottom:6px;font-size:1.08rem}
-.sign p{margin:0;color:var(--muted)}
-@media(max-width:900px){.sign-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.sign-grid{grid-template-columns:1fr}}
+/* lists with bold lead */
+.plain{list-style:none;padding:0}
+.plain li{padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.plain li:last-child{border-bottom:0}
 
-/* flavours */
-.flavours{background:var(--paper-2)}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 22px}
-.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:600 .95rem var(--sans);cursor:pointer;color:var(--ink)}
-.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px;display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
-.panel[hidden]{display:none}
-.panel h3{font-size:1.6rem;margin-bottom:.3em}
-.panel .what{color:var(--muted)}
-.panel dl{margin:0;display:grid;gap:18px}
-.panel dt{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark)}
-.panel dd{margin:4px 0 0}
-.panel ul{margin:8px 0 0;padding-left:1.1em}
-.panel li{margin-bottom:6px}
-.we-do{background:var(--accent-soft);border-radius:10px;padding:20px 22px}
-.we-do h4{margin:0 0 6px;font-size:1rem}
-@media(max-width:860px){.panel{grid-template-columns:1fr;padding:24px}}
-.noscript-note{font-size:.9rem;color:var(--muted)}
-
-/* storefront table */
-.table-wrap{overflow-x:auto;margin-top:36px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
-table{border-collapse:collapse;width:100%;min-width:760px;font-size:1rem}
-th,td{text-align:left;padding:18px 20px;border-bottom:1px solid var(--line);vertical-align:top}
-thead th{background:var(--ink);color:#fff;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
-tbody tr:last-child td{border-bottom:0}
-td:first-child{font-weight:800;white-space:nowrap}
-.cost{font-weight:800;color:var(--accent-dark);letter-spacing:.1em}
-.talk-credit{display:flex;gap:18px;align-items:center;margin-top:22px;color:var(--muted);font-size:.95rem}
-.talk-credit img{width:120px;height:80px;object-fit:cover;border-radius:8px}
-
-/* decisions */
-.decide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px}
-.decide{border-radius:var(--r);padding:28px;background:#fff;border:1px solid var(--line)}
-.decide .tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--paper-2);margin-bottom:12px}
-.decide p:last-child{margin:0}
-.decide.honest{background:var(--ink);color:#fff;border-color:var(--ink)}
-.decide.honest .tag{background:#3a332b;color:#ffb48f}
-@media(max-width:760px){.decide-grid{grid-template-columns:1fr}}
-
-/* services */
-.svc{background:var(--ink);color:#fff}
-.svc .lede{color:#cfc6ba}
-.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#3a332b;border:1px solid #3a332b;border-radius:var(--r);overflow:hidden;margin-top:44px}
-.svc-item{background:var(--ink);padding:28px 24px}
-.svc-item h3{font-size:1.08rem;margin-bottom:.4em}
-.svc-item p{margin:0;color:#bdb3a6;font-size:.96rem}
-.svc-item .num{font-size:.8rem;color:#ff8a57;font-weight:800;margin-bottom:10px;display:block}
-@media(max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
-
-/* process */
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;list-style:none;padding:0}
-.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:18px}
-.steps li::before{content:"0" counter(s);display:block;font-weight:800;color:var(--accent);margin-bottom:8px}
-.steps p{color:var(--muted);font-size:1rem}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-
-/* proof */
-.proof{background:var(--paper-2)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.stat b{display:block;font-size:2.4rem;line-height:1;letter-spacing:-.03em;margin-bottom:10px}
-.stat span{color:var(--muted);font-size:.96rem}
-.case{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--ink);color:#fff;border-radius:var(--r);padding:32px}
-.case .big{font-size:3.4rem;font-weight:800;color:#ff8a57;line-height:1;letter-spacing:-.03em}
-.case p{margin:0;color:#e3dbd0}
-@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}.case{grid-template-columns:1fr}}
-
-/* stage */
-.stage-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;margin-top:40px}
-.yt{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000}
-.yt button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
-.yt img{width:100%;height:100%;object-fit:cover;opacity:.8}
-.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.yt .play::after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
-.yt .yt-label{position:absolute;left:20px;bottom:18px;right:20px;color:#fff;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.6)}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.stage-side{display:grid;gap:22px;grid-template-rows:auto 1fr}
-.stage-side p{color:var(--muted);margin:0}
-.clip{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px}
-.clip video{border-radius:10px;width:150px;aspect-ratio:9/16;object-fit:cover;background:#000}
-.clip p{font-size:.95rem}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
-figure{margin:0}
-.gallery img{border-radius:var(--r);aspect-ratio:3/2;object-fit:cover;width:100%}
-figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}
-@media(max-width:900px){.stage-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.gallery{grid-template-columns:1fr}}
-
-/* team */
-.team{background:var(--paper-2)}
-.team-grid{display:grid;grid-template-columns:1fr 1.5fr .8fr;gap:22px;margin-top:40px;align-items:start}
-.team-grid img{border-radius:var(--r);width:100%;object-fit:cover}
-.team-grid .t1{aspect-ratio:3/4}.team-grid .t2{aspect-ratio:4/3}.team-grid .t3{aspect-ratio:3/4}
-.hours{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.hours div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.hours b{display:block;margin-bottom:4px}
-.hours span{color:var(--muted);font-size:.96rem}
-@media(max-width:860px){.team-grid,.hours{grid-template-columns:1fr}}
-
-/* faq */
-.faq-list{margin-top:36px;max-width:860px}
-details{border-bottom:1px solid var(--line);padding:20px 0}
-summary{cursor:pointer;font-weight:700;font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:20px}
+/* accordions */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 32px 16px 0;position:relative;font-weight:600;font-size:1.05rem}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--accent)}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.5rem;font-weight:400;color:var(--soft)}
 details[open] summary::after{content:"\2212"}
-details p{margin:14px 0 0;color:var(--muted)}
+summary .sub{display:block;font-weight:400;font-size:.9rem;color:var(--soft)}
+details .body{padding:0 0 18px}
+details h3{font-family:var(--sans);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin:16px 0 4px}
 
-/* cta */
-.cta{background:var(--accent);color:#fff;text-align:center}
-.cta h2{max-width:820px;margin:0 auto .4em}
-.cta p{max-width:640px;margin:0 auto 30px;color:#ffe6da;font-size:1.15rem}
-.cta .btn-primary{background:var(--ink)}
-.cta .btn-primary:hover{background:#000}
-footer{background:var(--ink);color:#bdb3a6;padding:48px 0;font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer a{color:#fff}
-footer nav{display:flex;flex-wrap:wrap;gap:20px}
+/* storefront comparison: stacked on phones, a table from 720px */
+.cmp{width:100%;border-collapse:collapse}
+.cmp thead{display:none}
+.cmp tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp tr:first-child{border-top:1px solid var(--line)}
+.cmp th[scope=row]{display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.15rem;font-weight:600;text-align:left}
+.cmp th[scope=row] b{font-family:var(--sans);font-size:.95rem;color:var(--accent-ink)}
+.cmp td{display:block;padding:2px 0}
+.cmp td::before{content:attr(data-label)": ";font-weight:600}
+.cmp td.cost{display:none}
+
+/* media strip: swipe on phones */
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;margin:0 auto;max-width:680px;-webkit-overflow-scrolling:touch;scroll-padding:0 20px}
+.strip figure{flex:0 0 82%;margin:0;scroll-snap-align:start}
+.strip figcaption{padding:6px 0 0}
+.strip img,.strip video{width:100%;border-radius:4px}
+.strip .tall{flex-basis:56%}
+
+.yt{position:relative;aspect-ratio:16/9;background:#000;margin:0 0 10px}
+.yt button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--accent);color:#fff;font-weight:600;padding:12px 20px;border-radius:6px;font-size:1rem;white-space:nowrap}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent)}
+.updated{margin-top:24px}
+
+footer{padding:32px 0 24px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+footer a{color:var(--soft)}
+
+/* sticky call bar on phones */
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,247,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .2s}
+.bar.show{transform:none}
+
+@media (min-width:720px){
+  body{font-size:18px;padding-bottom:0}
+  h1{font-size:2.9rem}
+  h2{font-size:1.9rem}
+  .hero{padding:40px 0 48px}
+  .btn{display:inline-block}
+  .btn-note{text-align:left}
+  .hero-photo{max-width:980px;margin:40px auto 0}
+  figcaption{padding:8px 0 0}
+  section{padding:56px 0}
+  .bar{display:none}
+  .cmp thead{display:table-header-group}
+  .cmp tr{display:table-row;border:0}
+  .cmp tr:first-child{border:0}
+  .cmp th,.cmp td{display:table-cell;padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-size:1rem}
+  .cmp thead th{font-size:.85rem;color:var(--soft);font-weight:600}
+  .cmp th[scope=row]{display:table-cell;font-size:1.05rem}
+  .cmp th[scope=row] b{display:none}
+  .cmp td::before{content:none}
+  .cmp td.cost{display:table-cell;white-space:nowrap}
+  .strip{max-width:980px;overflow:visible;display:grid;grid-template-columns:repeat(3,1fr)}
+  .strip figure,.strip .tall{flex:none}
+  .two{columns:2;column-gap:40px}
+  .two li{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
 </style>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@graph":[
-    {"@type":"Organization","@id":"https://www.ahyconsulting.com/#org","name":"Ahy Consulting","url":"https://www.ahyconsulting.com/","description":"Commerce and AI systems partner","foundingDate":"2015","founder":{"@type":"Person","name":"Harpreet Singh"}},
-    {"@type":"Service","name":"Adobe Commerce and Magento development","serviceType":"Ecommerce platform development","provider":{"@id":"https://www.ahyconsulting.com/#org"},"areaServed":["US","Europe","India"],"url":"https://magento.ahyconsulting.com/"},
+    {"@type":"Organization","@id":"https://www.ahyconsulting.com/#org","name":"Ahy Consulting","alternateName":"A.H.Y. Consulting","url":"https://www.ahyconsulting.com/","description":"Commerce and AI systems partner. Official Hyvä partner and supplier.","foundingDate":"2015","founder":{"@id":"https://magento.ahyconsulting.com/#harpreet"},
+     "location":[
+       {"@type":"Place","name":"Ahy Consulting, Thane (headquarters and delivery)","address":{"@type":"PostalAddress","addressLocality":"Thane","addressRegion":"Maharashtra","addressCountry":"IN"}},
+       {"@type":"Place","name":"Ahy Consulting, Long Valley (sales)","address":{"@type":"PostalAddress","addressLocality":"Long Valley","addressRegion":"NJ","addressCountry":"US"}}
+     ]},
+    {"@type":"Person","@id":"https://magento.ahyconsulting.com/#harpreet","name":"Harpreet Singh","jobTitle":"Founder","worksFor":{"@id":"https://www.ahyconsulting.com/#org"},"knowsAbout":["Magento","Adobe Commerce","Hyvä","Ecommerce"]},
+    {"@type":"ProfessionalService","@id":"https://magento.ahyconsulting.com/#service","name":"Ahy Consulting: Adobe Commerce and Magento services","url":"https://magento.ahyconsulting.com/","parentOrganization":{"@id":"https://www.ahyconsulting.com/#org"},
+     "description":"Upgrades, security patches, Hyvä storefronts, B2B, ERP and other integrations, migrations and support for Magento Open Source, Adobe Commerce, Adobe Commerce on Cloud, Adobe Commerce as a Cloud Service, Mage-OS and Magento 1 / OpenMage.",
+     "areaServed":[{"@type":"Country","name":"United States"},{"@type":"Place","name":"Europe"},{"@type":"Country","name":"India"}],
+     "knowsAbout":["Magento Open Source","Adobe Commerce","Adobe Commerce on Cloud infrastructure","Adobe Commerce as a Cloud Service","Mage-OS","OpenMage","Hyvä","Magento B2B","PWA Studio","Headless commerce"],
+     "hasOfferCatalog":{"@type":"OfferCatalog","name":"Magento and Adobe Commerce services","itemListElement":[
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Magento and Adobe Commerce upgrades and security patches"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hyvä storefront development and speed work"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Magento migrations, including Magento 1 to 2 and moves to Adobe Commerce as a Cloud Service"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Magento B2B commerce"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"ERP, PIM, CRM and order management integrations"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Headless and custom Magento builds"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"AI product discovery and recommendations for Magento"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Magento audits, rescue and support"}}
+     ]}},
+    {"@type":"VideoObject","name":"Flavours of Magento Development - Harpreet Singh | Meet Magento PH 2025","description":"Harpreet Singh, founder of Ahy Consulting, compares Magento storefronts (Luma, Hyvä, PWA Studio and custom headless) by cost and fit at Meet Magento Philippines 2025.","thumbnailUrl":"https://i.ytimg.com/vi/Qufdnj0CUsI/hqdefault.jpg","uploadDate":"2026-01-26T03:23:49-08:00","duration":"PT14M18S","embedUrl":"https://www.youtube-nocookie.com/embed/Qufdnj0CUsI","contentUrl":"https://www.youtube.com/watch?v=Qufdnj0CUsI","actor":{"@id":"https://magento.ahyconsulting.com/#harpreet"}},
+    {"@type":"WebPage","@id":"https://magento.ahyconsulting.com/#page","url":"https://magento.ahyconsulting.com/","name":"Adobe Commerce and Magento development for merchants","dateModified":"2026-12-21","about":{"@id":"https://magento.ahyconsulting.com/#service"},"author":{"@id":"https://magento.ahyconsulting.com/#harpreet"}},
     {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"Is the Adobe Commerce license worth it for us?","acceptedAnswer":{"@type":"Answer","text":"It is when you use what the license pays for: B2B company accounts, shared catalogs and quotes, Adobe's cloud hosting and support, and its search and merchandising tools. If you use few of them, Magento Open Source or Mage-OS may run the same store without the license. We look at what you use before recommending either."}},
-      {"@type":"Question","name":"Can we move to Hyvä without rebuilding the whole store?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hyvä replaces the storefront theme, not your catalog, orders, customers or admin. The work is in the extensions: each one that shows something on the storefront needs a Hyvä-compatible version, and where none exists, we build it."}},
-      {"@type":"Question","name":"We are still on Magento 1. Is it too late?","acceptedAnswer":{"@type":"Answer","text":"No, but every month adds risk, because Magento 1 has had no official security patches since June 2020. Your data, customers and URLs can move to Magento 2 or another platform. We plan the move so search rankings and customer logins survive it."}},
-      {"@type":"Question","name":"Do you work during US business hours?","acceptedAnswer":{"@type":"Answer","text":"Our team covers US mornings every day, and the full US day on request and during critical deployments. Sales runs from our office in Long Valley, New Jersey; delivery runs from Thane, India."}},
-      {"@type":"Question","name":"How much will our upgrade or project cost?","acceptedAnswer":{"@type":"Answer","text":"After an audit, we break the work into costed tasks using Function Point Analysis and share the numbers with you, so you can see what each part costs and decide what to do first."}}
+      {"@type": "Question", "name": "What does an Adobe Commerce or Magento development partner do for a merchant?", "acceptedAnswer": {"@type": "Answer", "text": "We keep the store upgraded and patched, make it faster, connect it to your ERP and other systems, and build the features your buyers need. Before any of that, we audit the store and give you a costed plan, so you decide what's worth doing."}},
+      {"@type": "Question", "name": "What is the difference between Magento Open Source and Adobe Commerce?", "acceptedAnswer": {"@type": "Answer", "text": "Magento Open Source is free and you host it. Adobe Commerce is the licensed edition: it adds B2B company accounts and quotes, customer segments, content staging, gift cards, reward points and Adobe support. Both run on the same core, so a store can move between them."}},
+      {"@type": "Question", "name": "What is Adobe Commerce as a Cloud Service, and how is it different from Adobe Commerce on Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "Adobe Commerce as a Cloud Service is Adobe's SaaS edition, introduced in June 2025. Adobe runs and updates the application, and customizations run outside the core through APIs, events and App Builder. Adobe Commerce on Cloud infrastructure is the hosted edition you upgrade yourself, where custom PHP code inside Magento still works."}},
+      {"@type": "Question", "name": "Is the Adobe Commerce license worth it for us?", "acceptedAnswer": {"@type": "Answer", "text": "It is when you use what the license pays for: B2B company accounts, shared catalogs and quotes, Adobe's cloud hosting and support, and its merchandising tools. If you use few of them, Magento Open Source or Mage-OS may run the same store without the license. We look at what you use before recommending either."}},
+      {"@type": "Question", "name": "What is Mage-OS, and is it safe to run a store on it?", "acceptedAnswer": {"@type": "Answer", "text": "Mage-OS is a distribution built on Magento Open Source, run by the Mage-OS Association, a non-profit. Magento extensions stay compatible with it. It's a sound choice for Open Source stores, as long as you test your own extensions and custom code before switching."}},
+      {"@type": "Question", "name": "Can we move to Hyvä without rebuilding the whole store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hyvä replaces the storefront theme, not your catalog, orders, customers or admin. The work is in the extensions: each one that shows something on the storefront needs a Hyvä-compatible version, and where none exists, we build it. Ahy is an official Hyvä partner and supplier."}},
+      {"@type": "Question", "name": "We're still on Magento 1. Is it too late?", "acceptedAnswer": {"@type": "Answer", "text": "No, but every month adds risk, because Magento 1 has had no official security patches since June 2020. Your data, customers and URLs can move to Magento 2 or another platform. We plan the move so search rankings and customer logins survive it."}},
+      {"@type": "Question", "name": "How much does Magento or Adobe Commerce development cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on four things: the edition, how many extensions and custom modules you run, which systems the store connects to, and the storefront you choose (Luma costs least, then Hyvä, PWA Studio and custom headless). We don't guess. After an audit, we break the work into costed tasks using Function Point Analysis and share the numbers, so you can see what each part costs and choose what to do first."}},
+      {"@type": "Question", "name": "Should we hire a Magento team in the US or in India?", "acceptedAnswer": {"@type": "Answer", "text": "A US team sits in your time zone. A team in India usually costs less, but you need overlap with your working day. We set it up so you get both: delivery from our team in Thane, India, sales in Long Valley, New Jersey, and US mornings covered every day."}},
+      {"@type": "Question", "name": "Do you work during US business hours?", "acceptedAnswer": {"@type": "Answer", "text": "Our team covers US mornings every day, and the full US day on request and during critical deployments. Sales runs from our office in Long Valley, New Jersey; delivery runs from Thane, India."}},
+      {"@type": "Question", "name": "Do you work with merchants in India and Europe too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our headquarters is in Thane, India, and we've worked with clients in the US and Europe since 2017."}},
+      {"@type": "Question", "name": "Can you take over a Magento store another team built?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We audit the code, extensions and hosting, document what we find and fix what's urgent first. Then we keep it running with planned upgrades and patches."}},
+      {"@type": "Question", "name": "Should we stay on Magento or move to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Magento if you need complex catalogs, B2B pricing, deep ERP integration or full control of the code. Move if your catalog is simple and Magento costs more to run than it earns you. We build on Shopify and WooCommerce too, so we'll tell you which fits."}}
     ]}
   ]
 }
@@ -215,348 +183,319 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/">Ahy<span>.</span> for Magento</a>
-    <nav aria-label="Main">
-      <a href="#flavours">Which Magento?</a>
-      <a href="#services">What we do</a>
-      <a href="#stage">On stage</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-primary" href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">Book a call</a>
-    </nav>
-  </div>
+<header>
+  <a class="brand" href="/">Ahy Consulting <span>/ Magento</span></a>
+  <a href="https://experts.ahycommerce.com/book/">Book a call</a>
 </header>
 
 <main id="main">
+<div class="hero">
+  <div class="col">
+    <h1>Run your Magento store like a business decision, not a tech project.</h1>
+    <p class="lede">Open Source, Adobe Commerce, Adobe's new cloud service or still Magento 1: whichever you run, you need three answers. What to keep, what to fix and what it will cost. We give you those in plain numbers, then do the work.</p>
+    <a class="btn" id="hero-cta" href="https://experts.ahycommerce.com/book/">Book a call with Harpreet</a>
+    <p class="btn-note small">Harpreet has built on Magento since 2010 and founded Ahy in 2015.</p>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/img/mmph-stage.webp" width="1600" height="1066" alt="Harpreet Singh on stage at Meet Magento Philippines 2025, presenting Flavours of Magento Development" fetchpriority="high">
+    <figcaption>Harpreet Singh at Meet Magento Philippines 2025.</figcaption>
+  </figure>
+  <div class="col">
+    <ul class="facts">
+      <li><b>Since 2010</b> on Magento</li>
+      <li><b>300+</b> digital products and solutions delivered by 2024</li>
+      <li><b>183</b> five-star client reviews</li>
+      <li><b>Official Hyvä partner</b> and supplier</li>
+      <li><b>US mornings</b> covered every day, from Thane, India and Long Valley, New Jersey</li>
+    </ul>
+  </div>
+</div>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="eyebrow">Adobe Commerce and Magento, for merchants</span>
-        <h1>Run your store like a business decision, not a tech project.</h1>
-        <p class="lede">Open Source, Adobe Commerce, Adobe's new cloud service or still Magento 1: whichever you run, you need three answers. What to keep, what to fix and what it will cost. We give you those answers in plain numbers, then do the work.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">Book a call with Harpreet</a>
-          <a class="btn btn-ghost" href="#flavours">Find your Magento</a>
-        </div>
-      </div>
-      <figure class="hero-photo">
-        <img src="assets/img/mmph-stage.webp" width="1600" height="1066" alt="Harpreet Singh on stage at Meet Magento Philippines 2025, presenting Flavours of Magento Development" fetchpriority="high">
-        <figcaption>Harpreet Singh, founder, at Meet Magento Philippines 2025</figcaption>
-      </figure>
-    </div>
-    <div class="hero-facts">
-      <span><b>Since 2010</b> on Magento</span>
-      <span><b>300+</b> digital products delivered</span>
-      <span><b>183</b> five-star client reviews</span>
-      <span><b>Official Hyvä</b> partner and supplier</span>
-    </div>
+<section id="why">
+  <div class="col">
+    <h2>Why do merchants call us?</h2>
+    <p>Sixteen years in, few Magento problems are new to us. These are the ones that cost merchants the most while they wait.</p>
+    <ul class="plain">
+      <li><b>You've skipped upgrades because the last one broke checkout.</b> Now you're several versions behind, security patches pile up and every month makes the jump bigger.</li>
+      <li><b>Your Adobe Commerce renewal is coming up.</b> And nobody can tell you which licensed features the store uses, or whether the price still earns its keep.</li>
+      <li><b>Mobile pages are slow and paid traffic bounces.</b> You're paying for clicks that leave before the product page finishes loading.</li>
+      <li><b>The store, the ERP and the warehouse disagree.</b> Stock, prices and order status drift apart, and your team fixes it by hand every morning.</li>
+      <li><b>B2B buyers still email their orders,</b> because the portal can't show their contract pricing, approvals or reorder lists.</li>
+      <li><b>The people who built it are gone.</b> Dozens of extensions, custom code nobody documented and a fear of touching anything before peak season.</li>
+    </ul>
   </div>
 </section>
 
-<section class="signs" aria-labelledby="signs-h">
-  <div class="wrap">
-    <span class="eyebrow">Sound familiar?</span>
-    <h2 id="signs-h">Most merchants call us about one of these.</h2>
-    <p class="lede">Sixteen years in, few Magento problems are new to us. These are the ones that cost merchants the most money while they wait.</p>
-    <div class="sign-grid">
-      <div class="sign"><strong>You've skipped upgrades because the last one broke checkout.</strong><p>Now you're several versions behind, security patches pile up and every month makes the jump bigger.</p></div>
-      <div class="sign"><strong>Your Adobe Commerce renewal is coming up.</strong><p>And nobody can tell you which licensed features the store uses, or whether the price still earns its keep.</p></div>
-      <div class="sign"><strong>Mobile pages are slow and paid traffic bounces.</strong><p>You're paying for clicks that leave before the product page finishes loading.</p></div>
-      <div class="sign"><strong>The store, the ERP and the warehouse disagree.</strong><p>Stock, prices and order status drift apart, and your team fixes it by hand every morning.</p></div>
-      <div class="sign"><strong>B2B buyers still email their orders.</strong><p>Because the portal can't show their contract pricing, approvals or reorder lists.</p></div>
-      <div class="sign"><strong>The people who built it are gone.</strong><p>There are dozens of extensions, custom code nobody documented and a fear of touching anything before peak season.</p></div>
-    </div>
+<section id="editions">
+  <div class="col">
+    <h2>Which Magento are you running?</h2>
+    <p>"Magento" now covers seven products with different costs, owners and upgrade paths. Open yours.</p>
+    <details id="magento-open-source" open>
+      <summary>Magento Open Source<span class="sub">Free. You own the code and the hosting.</span></summary>
+      <div class="body">
+        <p>The free edition of Magento. You own the code and the hosting, and you pay no license.</p>
+        <h3>It fits when</h3><p>You want full control, a custom catalog or checkout, and you&#x27;d rather spend on the store than on a license.</p>
+        <h3>Watch out for</h3><p>You own security patches, hosting and upgrades. Skip them and the store quietly falls behind.</p>
+        <h3>What we'd do</h3><ul><li>Audit extensions, custom code and patch level</li><li>Upgrade to the current 2.4 release on a schedule you can plan around</li><li>Move the storefront to Hyvä for faster mobile pages</li><li>Set up monitoring so you hear about problems before customers do</li></ul>
+      </div>
+    </details>
+    <details id="adobe-commerce">
+      <summary>Adobe Commerce<span class="sub">Licensed, hosted by you.</span></summary>
+      <div class="body">
+        <p>The licensed edition you host yourself. It adds B2B, customer segments, content staging, gift cards, reward points and Adobe support.</p>
+        <h3>It fits when</h3><p>You use the licensed features every week and want Adobe behind the platform.</p>
+        <h3>Watch out for</h3><p>Paying for features the store never switched on. It&#x27;s easy to renew a license out of habit.</p>
+        <h3>What we'd do</h3><ul><li>Map which licensed features you use, before renewal</li><li>Upgrade and patch to Adobe&#x27;s supported releases</li><li>Put the features you pay for to work: segments, staging, B2B</li><li>Tell you honestly if Open Source would do the same job</li></ul>
+      </div>
+    </details>
+    <details id="adobe-commerce-cloud">
+      <summary>Adobe Commerce on Cloud infrastructure<span class="sub">Licensed, hosted by Adobe.</span></summary>
+      <div class="body">
+        <p>Adobe Commerce hosted by Adobe, with staging and production environments, a CDN and deployment tooling included.</p>
+        <h3>It fits when</h3><p>You want Adobe to run the servers and your team to focus on the store.</p>
+        <h3>Watch out for</h3><p>Deployments that fail on Cloud&#x27;s rules, and environments nobody has tuned since launch.</p>
+        <h3>What we'd do</h3><ul><li>Fix the deployment pipeline so releases stop being events</li><li>Tune caching, Fastly and indexing for peak traffic</li><li>Upgrade within Adobe&#x27;s support windows</li><li>Keep staging and production in step</li></ul>
+      </div>
+    </details>
+    <details id="adobe-commerce-as-a-cloud-service">
+      <summary>Adobe Commerce as a Cloud Service<span class="sub">Adobe&#x27;s SaaS edition, introduced June 2025.</span></summary>
+      <div class="body">
+        <p>Adobe runs and updates the application for you, SaaS style. Customizations run outside the core, through APIs, events and Adobe App Builder.</p>
+        <h3>It fits when</h3><p>You&#x27;re tired of upgrade projects and can live with changing how custom features are built.</p>
+        <h3>Watch out for</h3><p>PHP code that changes Magento from the inside won&#x27;t carry over. On the SaaS edition, that kind of customization has to be rebuilt as apps outside the core.</p>
+        <h3>What we'd do</h3><ul><li>Check which of your customizations can move, and what they&#x27;ll cost to rebuild</li><li>Plan the move from Adobe Commerce or Open Source</li><li>Rebuild integrations against Adobe&#x27;s APIs, events and App Builder</li><li>Tell you plainly if staying put is the better deal</li></ul>
+      </div>
+    </details>
+    <details id="b2b">
+      <summary>Magento B2B<span class="sub">Company accounts, contract pricing, quotes.</span></summary>
+      <div class="body">
+        <p>Company accounts, buyer roles, shared catalogs, contract pricing, quotes, requisition lists and purchase orders. Adobe Commerce includes them; on Open Source we build or add what you need.</p>
+        <h3>It fits when</h3><p>Your buyers reorder the same things, need approvals or have their own prices.</p>
+        <h3>Watch out for</h3><p>B2B features switched on but never connected to the ERP, so sales reps still re-key orders.</p>
+        <h3>What we'd do</h3><ul><li>Connect pricing, credit limits and stock to your ERP</li><li>Set up company accounts, roles and approval rules</li><li>Make reorders and quick order by SKU fast for buyers</li><li>Run B2B and B2C from one store when that&#x27;s simpler</li></ul>
+      </div>
+    </details>
+    <details id="mage-os">
+      <summary>Mage-OS<span class="sub">Community distribution of Open Source.</span></summary>
+      <div class="body">
+        <p>A distribution built on Magento Open Source and run by the Mage-OS Association, a non-profit. It ships community fixes and improvements, and Magento extensions stay compatible.</p>
+        <h3>It fits when</h3><p>You run Open Source and want a path that doesn&#x27;t depend only on Adobe&#x27;s roadmap.</p>
+        <h3>Watch out for</h3><p>Checking that every extension you rely on is tested on it before you switch.</p>
+        <h3>What we'd do</h3><ul><li>Compare Mage-OS and Magento Open Source for your store</li><li>Test your extensions and custom code on it</li><li>Switch with a rollback plan</li></ul>
+      </div>
+    </details>
+    <details id="magento-1">
+      <summary>Magento 1 and OpenMage<span class="sub">No official patches since June 2020.</span></summary>
+      <div class="body">
+        <p>Magento 1 stopped getting official security patches in June 2020. OpenMage LTS is a community fork that keeps it patched.</p>
+        <h3>It fits when</h3><p>You need time: OpenMage can buy months while a move is planned.</p>
+        <h3>Watch out for</h3><p>Payment providers, hosting and extensions dropping support one by one.</p>
+        <h3>What we'd do</h3><ul><li>Secure the store now, with OpenMage if needed</li><li>Move products, customers, orders and URLs to Magento 2, or another platform if that suits you better</li><li>Keep search rankings and customer logins through the move</li></ul>
+      </div>
+    </details>
   </div>
 </section>
 
-<section class="flavours" id="flavours" aria-labelledby="flav-h">
-  <div class="wrap">
-    <span class="eyebrow">Every flavour of Magento</span>
-    <h2 id="flav-h">Which Magento are you running?</h2>
-    <p class="lede">The name "Magento" now covers several products with different costs, owners and upgrade paths. Pick yours to see what it means for you and what we'd do.</p>
-
-    <div class="tabs" role="tablist" aria-label="Magento editions">
-      <button class="tab" role="tab" id="t-os" aria-controls="p-os" aria-selected="true">Magento Open Source</button>
-      <button class="tab" role="tab" id="t-ac" aria-controls="p-ac" aria-selected="false" tabindex="-1">Adobe Commerce</button>
-      <button class="tab" role="tab" id="t-cloud" aria-controls="p-cloud" aria-selected="false" tabindex="-1">Adobe Commerce on Cloud</button>
-      <button class="tab" role="tab" id="t-saas" aria-controls="p-saas" aria-selected="false" tabindex="-1">Adobe Commerce as a Cloud Service</button>
-      <button class="tab" role="tab" id="t-b2b" aria-controls="p-b2b" aria-selected="false" tabindex="-1">B2B</button>
-      <button class="tab" role="tab" id="t-mageos" aria-controls="p-mageos" aria-selected="false" tabindex="-1">Mage-OS</button>
-      <button class="tab" role="tab" id="t-m1" aria-controls="p-m1" aria-selected="false" tabindex="-1">Magento 1 / OpenMage</button>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-os" aria-labelledby="t-os">
-      <div>
-        <h3>Magento Open Source</h3>
-        <p class="what">The free edition. You own the code and the hosting, and you pay no license.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You want full control, a custom catalog or checkout, and you'd rather spend on the store than on a license.</dd>
-          <dt>Watch out for</dt><dd>You own security patches, hosting and upgrades. Skip them and the store quietly falls behind.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Audit extensions, custom code and patch level</li><li>Upgrade to the current 2.4 release on a schedule you can plan around</li><li>Move the storefront to Hyvä for faster mobile pages</li><li>Set up monitoring so you hear about problems before customers do</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-ac" aria-labelledby="t-ac" hidden>
-      <div>
-        <h3>Adobe Commerce</h3>
-        <p class="what">The licensed edition you host yourself. It adds B2B, customer segments, content staging, gift cards, reward points and Adobe support.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You use the licensed features every week and want Adobe behind the platform.</dd>
-          <dt>Watch out for</dt><dd>Paying for features the store never switched on. It's easy to renew a license out of habit.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Map which licensed features you use, before renewal</li><li>Upgrade and patch to Adobe's supported releases</li><li>Put the features you pay for to work: segments, staging, B2B</li><li>Give you an honest view if Open Source would do the same job</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-cloud" aria-labelledby="t-cloud" hidden>
-      <div>
-        <h3>Adobe Commerce on Cloud infrastructure</h3>
-        <p class="what">Adobe Commerce hosted by Adobe, with staging and production environments, a CDN and deployment tooling included.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You want Adobe to run the servers and your team to focus on the store.</dd>
-          <dt>Watch out for</dt><dd>Deployments that fail on Cloud's rules, and environments nobody has tuned since launch.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Fix the deployment pipeline so releases stop being events</li><li>Tune caching, Fastly and indexing for peak traffic</li><li>Upgrade within Adobe's support windows</li><li>Keep staging and production in step</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-saas" aria-labelledby="t-saas" hidden>
-      <div>
-        <h3>Adobe Commerce as a Cloud Service</h3>
-        <p class="what">Adobe's newest option: Adobe runs and upgrades the core for you, SaaS style. Customisations move out of the core into apps and APIs.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You're tired of upgrade projects and can live with changing how custom features are built.</dd>
-          <dt>Watch out for</dt><dd>Custom code that edits Magento's core won't carry over as it is. It has to be rebuilt as extensions outside the core.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Check which of your customisations can move, and what they'll cost to rebuild</li><li>Plan the move from Adobe Commerce or Open Source</li><li>Rebuild integrations against Adobe's APIs and events</li><li>Tell you plainly if staying put is the better deal</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-b2b" aria-labelledby="t-b2b" hidden>
-      <div>
-        <h3>B2B on Magento</h3>
-        <p class="what">Company accounts, buyer roles, shared catalogs, contract pricing, quotes, requisition lists and purchase orders. Adobe Commerce includes them; on Open Source we build or add what you need.</p>
-        <dl>
-          <dt>It fits when</dt><dd>Your buyers order the same things again, need approvals or have their own prices.</dd>
-          <dt>Watch out for</dt><dd>B2B features switched on but never connected to the ERP, so sales reps still re-key orders.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Connect pricing, credit limits and stock to your ERP</li><li>Set up company accounts, roles and approval rules</li><li>Make reorders and quick order by SKU fast for buyers</li><li>Run B2B and B2C from one store when that's simpler</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-mageos" aria-labelledby="t-mageos" hidden>
-      <div>
-        <h3>Mage-OS</h3>
-        <p class="what">A community distribution of Magento Open Source, run by the Mage-OS association. Same code base, released and improved by the community.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You run Open Source and want a community-led path that doesn't depend on Adobe's roadmap.</dd>
-          <dt>Watch out for</dt><dd>Checking that every extension you rely on is tested on it before you switch.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Compare Mage-OS and Magento Open Source for your store</li><li>Test your extensions and custom code on it</li><li>Switch with a rollback plan</li></ul></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-m1" aria-labelledby="t-m1" hidden>
-      <div>
-        <h3>Magento 1 and OpenMage</h3>
-        <p class="what">Magento 1 stopped getting official security patches in June 2020. OpenMage LTS is a community fork that keeps it patched.</p>
-        <dl>
-          <dt>It fits when</dt><dd>You need time: OpenMage can buy months while a move is planned.</dd>
-          <dt>Watch out for</dt><dd>Payment providers, hosting and extensions dropping support one by one.</dd>
-        </dl>
-      </div>
-      <div class="we-do"><h4>What we'd do</h4><ul><li>Secure the store now, with OpenMage if needed</li><li>Move products, customers, orders and URLs to Magento 2, or another platform if that suits you better</li><li>Keep search rankings and customer logins through the move</li></ul></div>
-    </div>
-    <noscript><p class="noscript-note">All seven editions are listed above; turn on JavaScript to switch between them.</p></noscript>
+<section id="storefront">
+  <div class="col">
+    <h2>Which Magento storefront should you choose?</h2>
+    <p>The storefront decides how fast your pages load and what every change costs. This is the short version of the comparison Harpreet presented at Meet Magento Philippines 2025.</p>
+    <table class="cmp">
+      <thead><tr><th scope="col">Storefront</th><th scope="col">What it is</th><th scope="col">Good for</th><th scope="col">Cost to build</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Luma <b>$</b></th><td data-label="What it is">Magento's original theme</td><td data-label="Good for">Stores that need every extension to work and don't compete on speed</td><td class="cost">$</td></tr>
+        <tr><th scope="row">Hyvä <b>$$</b></th><td data-label="What it is">A light theme built on Tailwind CSS and Alpine.js</td><td data-label="Good for">Most stores: much faster pages at a moderate cost, same Magento admin</td><td class="cost">$$</td></tr>
+        <tr><th scope="row">PWA Studio <b>$$$</b></th><td data-label="What it is">Adobe's React storefront over GraphQL</td><td data-label="Good for">Stores that want an app-like feel and have a React team</td><td class="cost">$$$</td></tr>
+        <tr><th scope="row">Custom headless <b>$$$$</b></th><td data-label="What it is">Your own front end (Next.js, Vue and others) on Magento's APIs</td><td data-label="Good for">Brands that need full design freedom and can fund it</td><td class="cost">$$$$</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:1em">Our honest take from the same talk: Hyvä is fast, but if you run hundreds of extensions, some won't have Hyvä versions yet. We check every one before you commit, and build the ones that are missing.</p>
   </div>
 </section>
 
-<section aria-labelledby="front-h">
-  <div class="wrap">
-    <span class="eyebrow">The part your customers see</span>
-    <h2 id="front-h">Choose a storefront by what it costs you, not by what's new.</h2>
-    <p class="lede">The storefront decides how fast your pages load and how much every change costs. Here's the short version of the comparison Harpreet presented at Meet Magento Philippines.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Storefront</th><th>What it is</th><th>Good for</th><th>Cost to build</th></tr></thead>
-        <tbody>
-          <tr><td>Luma</td><td>Magento's original theme</td><td>Stores that need to work with any extension, and don't compete on speed</td><td class="cost">$</td></tr>
-          <tr><td>Hyvä</td><td>A light theme built on Tailwind CSS and Alpine.js</td><td>Most stores: much faster pages at a moderate cost, with the same Magento admin</td><td class="cost">$$</td></tr>
-          <tr><td>PWA Studio</td><td>Adobe's React storefront, over GraphQL</td><td>Stores that want an app-like experience and have a React team</td><td class="cost">$$$</td></tr>
-          <tr><td>Custom headless</td><td>Your own front end (Next.js, Vue and others) on Magento's APIs</td><td>Brands that need full freedom in design and content, and can fund it</td><td class="cost">$$$$</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="talk-credit">
-      <img src="assets/img/mmph-flavours.webp" width="1600" height="1066" alt="Harpreet presenting the storefront comparison slide at Meet Magento Philippines 2025" loading="lazy">
-      <p>Our honest take from the same talk: Hyvä is fast, but if you run hundreds of extensions, some won't have Hyvä versions yet. We check every one before you commit, and build the ones that are missing.</p>
-    </div>
+<section id="decide">
+  <div class="col">
+    <h2>Should you stay on Magento, upgrade or move?</h2>
+    <p>The advice we'd give if it were our money.</p>
+    <ul class="plain">
+      <li><b>Stay and upgrade</b> if the store works and the problems are speed or old code. Upgrade, clear out unused extensions and move to Hyvä. It's the cheapest way to a faster, safer store.</li>
+      <li><b>Stay on Adobe Commerce</b> if you use B2B, staging or Adobe's cloud every week. Then the license pays for itself, and our job is to make sure those features are switched on and connected.</li>
+      <li><b>Move to Open Source or Mage-OS</b> if you pay a license for features you don't use. Same store, minus the license. We map what you'd lose before you decide.</li>
+      <li><b>Leave Magento</b> if your catalog is simple and Magento is more than you need. We'll say so. We build on Shopify and WooCommerce too, so we don't need you to stay.</li>
+    </ul>
   </div>
 </section>
 
-<section style="padding-top:0" aria-labelledby="decide-h">
-  <div class="wrap">
-    <span class="eyebrow">Stay, upgrade or move?</span>
-    <h2 id="decide-h">The advice we'd give if it were our money.</h2>
-    <div class="decide-grid">
-      <div class="decide"><span class="tag">Stay and upgrade</span><h3>Your store works and the problems are speed or debt.</h3><p>Upgrade, clean out unused extensions and move to Hyvä. It's the cheapest way to a faster, safer store.</p></div>
-      <div class="decide"><span class="tag">Stay on Adobe Commerce</span><h3>You use B2B, staging or Adobe's cloud every week.</h3><p>Then the license pays for itself. Our job is to make sure those features are switched on and connected.</p></div>
-      <div class="decide"><span class="tag">Move to Open Source or Mage-OS</span><h3>You pay a license for features you don't use.</h3><p>The same store, minus the license. We map what you'd lose before you decide.</p></div>
-      <div class="decide honest"><span class="tag">Leave Magento</span><h3>Your catalog is simple and Magento is more than you need.</h3><p>We'll say so. We build on Shopify and WooCommerce too, so we don't need you to stay on Magento.</p></div>
-    </div>
+<section id="services">
+  <div class="col">
+    <h2>What do we do for Magento stores?</h2>
+    <p>One team for upgrades, integrations and the night it breaks.</p>
+    <ul class="two">
+      <li><b>Upgrades and security patches,</b> tested on staging and released with a rollback ready.</li>
+      <li><b>Speed and Hyvä:</b> Hyvä storefronts, Core Web Vitals, caching and search tuned for peak days.</li>
+      <li><b>Migrations:</b> Magento 1 to 2, Open Source to Adobe Commerce and back, to Adobe's cloud service, or off another platform.</li>
+      <li><b>B2B commerce:</b> company accounts, contract pricing, quotes, approvals and quick reorder.</li>
+      <li><b>Integrations:</b> ERP, PIM, order management, CRM, payments, tax and shipping, over REST and GraphQL.</li>
+      <li><b>Headless and custom builds:</b> PWA Studio, Next.js or Vue front ends, and extensions built for your process.</li>
+      <li><b>AI in your store:</b> product discovery, recommendations and demand prediction, with a person approving the decisions that matter.</li>
+      <li><b>Audits, rescue and support:</b> taking over stores others built, documenting them and keeping them running.</li>
+    </ul>
   </div>
 </section>
 
-<section class="svc" id="services" aria-labelledby="svc-h">
-  <div class="wrap">
-    <span class="eyebrow" style="color:#ff8a57">What we do</span>
-    <h2 id="svc-h">Everything a Magento store needs, under one roof.</h2>
-    <p class="lede">You shouldn't need one firm for upgrades, another for integrations and a third when it breaks at night.</p>
-    <div class="svc-grid">
-      <div class="svc-item"><span class="num">01</span><h3>Upgrades and security patches</h3><p>Planned, tested on staging and released with a rollback ready.</p></div>
-      <div class="svc-item"><span class="num">02</span><h3>Speed and Hyvä</h3><p>Hyvä storefronts, Core Web Vitals, caching and search tuned for peak days.</p></div>
-      <div class="svc-item"><span class="num">03</span><h3>Migrations</h3><p>Magento 1 to 2, Open Source to Adobe Commerce and back, to Adobe's cloud service, or off another platform.</p></div>
-      <div class="svc-item"><span class="num">04</span><h3>B2B commerce</h3><p>Company accounts, contract pricing, quotes, approvals and quick reorder.</p></div>
-      <div class="svc-item"><span class="num">05</span><h3>Integrations</h3><p>ERP, PIM, order management, CRM, payments, tax and shipping, with REST and GraphQL APIs built to last.</p></div>
-      <div class="svc-item"><span class="num">06</span><h3>Headless and custom builds</h3><p>PWA Studio, Next.js or Vue front ends, and extensions built for your process.</p></div>
-      <div class="svc-item"><span class="num">07</span><h3>AI in your store</h3><p>Product discovery, recommendations and demand prediction, with a person approving the decisions that matter.</p></div>
-      <div class="svc-item"><span class="num">08</span><h3>Audits, rescue and support</h3><p>Taking over stores others built, documenting them and keeping them running.</p></div>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="how-h">
-  <div class="wrap">
-    <span class="eyebrow">How it works</span>
-    <h2 id="how-h">You see the numbers before you commit.</h2>
-    <ol class="steps">
-      <li><h3>Audit</h3><p>We read the code, extensions, hosting and analytics, and tell you what's costing you money.</p></li>
-      <li><h3>Costed plan</h3><p>Work broken into costed tasks with Function Point Analysis, numbers shared, so you choose what to do first.</p></li>
-      <li><h3>Build in small releases</h3><p>Each release tested on staging and shipped with a rollback ready. No big-bang launches.</p></li>
-      <li><h3>Run</h3><p>Monitoring, patches and fixes, with our team on during US mornings and through your launches.</p></li>
+<section id="how">
+  <div class="col">
+    <h2>How does a project with us run?</h2>
+    <ol>
+      <li><b>Audit.</b> We read the code, extensions, hosting and analytics, and tell you what's costing you money.</li>
+      <li><b>Costed plan.</b> The work is broken into costed tasks with Function Point Analysis and the numbers are shared with you, so you choose what to do first.</li>
+      <li><b>Small releases.</b> Each one tested on staging and shipped with a rollback ready. No big-bang launches.</li>
+      <li><b>Run.</b> Monitoring, patches and fixes, with our team on during US mornings and through your launches.</li>
     </ol>
+    <h3 style="margin-top:1.6em">One result</h3>
+    <blockquote>
+      <p><b>NoblePlus</b>, a pharmacy and skincare group, moved off a legacy platform to Magento with its ERP and CRM connected. We integrated the Magento backend with their Knowlarity call system, and call center efficiency rose by <b>234%</b>.</p>
+    </blockquote>
   </div>
 </section>
 
-<section class="proof" aria-labelledby="proof-h">
-  <div class="wrap">
-    <span class="eyebrow">Track record</span>
-    <h2 id="proof-h">Sixteen years of Magento, in numbers.</h2>
-    <div class="stats">
-      <div class="stat"><b>2010</b><span>Harpreet started building on Magento. Ahy followed in 2015.</span></div>
-      <div class="stat"><b>300+</b><span>digital products and solutions delivered by 2024</span></div>
-      <div class="stat"><b>183</b><span>five-star client reviews</span></div>
-      <div class="stat"><b>2017</b><span>first clients in the US and Europe</span></div>
+<section id="stage">
+  <div class="col">
+    <h2>Where have we talked about Magento?</h2>
+    <p>At Meet Magento Philippines 2025, Harpreet's talk <i>Flavours of Magento Development</i> compared Luma, Hyvä, PWA Studio and custom headless by what each costs and what it's good for. In 2026 Harpreet was on the main stage and a panel at Meet Magento India in Ahmedabad.</p>
+    <div class="yt" id="yt">
+      <button type="button" aria-label="Play Flavours of Magento Development, Meet Magento Philippines 2025">
+        <img src="assets/img/mmph-flavours.webp" width="1600" height="1066" alt="" loading="lazy">
+        <span class="play">Play the talk (14 min)</span>
+      </button>
     </div>
-    <div class="case">
-      <div class="big">234%</div>
-      <p><strong>NoblePlus, a pharmacy and skincare group,</strong> moved off a legacy platform to Magento with its ERP and CRM connected. We integrated the Magento backend with their Knowlarity call system, and call center efficiency rose by 234%.</p>
-    </div>
+    <p class="small"><a href="https://www.youtube.com/watch?v=Qufdnj0CUsI">Watch on YouTube</a></p>
+  </div>
+  <div class="strip" aria-label="Meet Magento India 2026">
+    <figure class="tall">
+      <video src="assets/video/mmin-stage.mp4" poster="assets/video/mmin-stage-poster.webp" width="540" height="960" controls muted playsinline preload="none"></video>
+      <figcaption>Main stage, Meet Magento India 2026</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/mmin-panel.webp" width="1600" height="1068" alt="Harpreet speaking on a panel at Meet Magento India 2026" loading="lazy">
+      <figcaption>Panel, Meet Magento India 2026</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/mmin-stage.webp" width="1600" height="1065" alt="Harpreet on stage at Meet Magento India 2026" loading="lazy">
+      <figcaption>On stage, Meet Magento India 2026</figcaption>
+    </figure>
   </div>
 </section>
 
-<section id="stage" aria-labelledby="stage-h">
-  <div class="wrap">
-    <span class="eyebrow">On stage</span>
-    <h2 id="stage-h">We talk about Magento where the Magento community meets.</h2>
-    <div class="stage-grid">
-      <div class="yt" id="yt">
-        <button type="button" aria-label="Play the talk Flavours of Magento Development, Meet Magento Philippines 2025">
-          <img src="assets/img/mmph-hyva-cons.webp" width="1600" height="1066" alt="" loading="lazy">
-          <span class="play" aria-hidden="true"></span>
-          <span class="yt-label">Flavours of Magento Development, Meet Magento Philippines 2025</span>
-        </button>
-      </div>
-      <div class="stage-side">
-        <p><strong>Flavours of Magento Development.</strong> Harpreet's talk at Meet Magento Philippines 2025 compares Luma, Hyvä, PWA Studio and custom headless by what each costs and what it's good for, including where Hyvä still falls short. <a href="https://www.youtube.com/watch?v=Qufdnj0CUsI" target="_blank" rel="noopener">Watch on YouTube</a>.</p>
-        <div class="clip">
-          <video src="assets/video/mmin-stage.mp4" poster="assets/video/mmin-stage-poster.webp" controls muted playsinline preload="none" width="540" height="960"></video>
-          <p><strong>Meet Magento India 2026, Ahmedabad.</strong> On the main stage, and on the panel "From Scale to Substance: What Indian Agencies and Product Founders Expect Next".</p>
-        </div>
-      </div>
-    </div>
-    <div class="gallery">
-      <figure><img src="assets/img/mmin-panel.webp" width="1600" height="1068" alt="Harpreet speaking on a panel at Meet Magento India 2026" loading="lazy"><figcaption>Panel, Meet Magento India 2026</figcaption></figure>
-      <figure><img src="assets/img/mmin-stage.webp" width="1600" height="1065" alt="Harpreet on stage at Meet Magento India 2026" loading="lazy"><figcaption>On stage, Meet Magento India 2026</figcaption></figure>
-      <figure><img src="assets/img/mmin-speaker.webp" width="1200" height="800" alt="Harpreet with a speaker badge at Meet Magento India 2026" loading="lazy"><figcaption>Speaker, Meet Magento India 2026</figcaption></figure>
-    </div>
+<section id="team">
+  <div class="col">
+    <h2>Who works on your store?</h2>
+    <p>Engineers who know Magento's internals, working the hours your business runs. Delivery runs from our headquarters in Thane, India. Sales runs from Long Valley, New Jersey. The team covers US mornings every day, and the full US day on request and during critical deployments.</p>
+  </div>
+  <div class="strip" aria-label="The Ahy team">
+    <figure class="tall">
+      <img src="assets/img/team-thane.webp" width="1050" height="1400" alt="The Ahy team around a meeting table" loading="lazy">
+      <figcaption>The team in Thane</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/team-office.webp" width="1600" height="1200" alt="The Ahy team celebrating in the office" loading="lazy">
+      <figcaption>In the office</figcaption>
+    </figure>
+    <figure class="tall">
+      <img src="assets/img/early-days.webp" width="750" height="1000" alt="An Ahy developer at work in 2017" loading="lazy">
+      <figcaption>2017, early days</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="team" aria-labelledby="team-h">
-  <div class="wrap">
-    <span class="eyebrow">The people on your store</span>
-    <h2 id="team-h">A team that has grown up with Magento.</h2>
-    <p class="lede">Engineers who know Magento's internals, working the hours your business runs.</p>
-    <div class="team-grid">
-      <figure><img class="t1" src="assets/img/team-thane.webp" width="1050" height="1400" alt="The Ahy team around a meeting table" loading="lazy"></figure>
-      <figure><img class="t2" src="assets/img/team-office.webp" width="1600" height="1200" alt="The Ahy team celebrating in the office" loading="lazy"></figure>
-      <figure><img class="t3" src="assets/img/early-days.webp" width="750" height="1000" alt="An Ahy developer at work in 2017" loading="lazy"><figcaption>2017, early days</figcaption></figure>
-    </div>
-    <div class="hours">
-      <div><b>US mornings, every day</b><span>Our team overlaps with your working day, and covers the full US day on request.</span></div>
-      <div><b>On call for launches</b><span>Critical deployments and peak season get the full US shift.</span></div>
-      <div><b>Thane and New Jersey</b><span>Delivery from Thane, India. Sales from Long Valley, New Jersey.</span></div>
-    </div>
+<section id="faq">
+  <div class="col">
+    <h2>Questions merchants ask us</h2>
+    <details>
+      <summary>What does an Adobe Commerce or Magento development partner do for a merchant?</summary>
+      <div class="body"><p>We keep the store upgraded and patched, make it faster, connect it to your ERP and other systems, and build the features your buyers need. Before any of that, we audit the store and give you a costed plan, so you decide what&#x27;s worth doing.</p></div>
+    </details>
+    <details>
+      <summary>What is the difference between Magento Open Source and Adobe Commerce?</summary>
+      <div class="body"><p>Magento Open Source is free and you host it. Adobe Commerce is the licensed edition: it adds B2B company accounts and quotes, customer segments, content staging, gift cards, reward points and Adobe support. Both run on the same core, so a store can move between them.</p></div>
+    </details>
+    <details>
+      <summary>What is Adobe Commerce as a Cloud Service, and how is it different from Adobe Commerce on Cloud?</summary>
+      <div class="body"><p>Adobe Commerce as a Cloud Service is Adobe&#x27;s SaaS edition, introduced in June 2025. Adobe runs and updates the application, and customizations run outside the core through APIs, events and App Builder. Adobe Commerce on Cloud infrastructure is the hosted edition you upgrade yourself, where custom PHP code inside Magento still works.</p></div>
+    </details>
+    <details>
+      <summary>Is the Adobe Commerce license worth it for us?</summary>
+      <div class="body"><p>It is when you use what the license pays for: B2B company accounts, shared catalogs and quotes, Adobe&#x27;s cloud hosting and support, and its merchandising tools. If you use few of them, Magento Open Source or Mage-OS may run the same store without the license. We look at what you use before recommending either.</p></div>
+    </details>
+    <details>
+      <summary>What is Mage-OS, and is it safe to run a store on it?</summary>
+      <div class="body"><p>Mage-OS is a distribution built on Magento Open Source, run by the Mage-OS Association, a non-profit. Magento extensions stay compatible with it. It&#x27;s a sound choice for Open Source stores, as long as you test your own extensions and custom code before switching.</p></div>
+    </details>
+    <details>
+      <summary>Can we move to Hyvä without rebuilding the whole store?</summary>
+      <div class="body"><p>Yes. Hyvä replaces the storefront theme, not your catalog, orders, customers or admin. The work is in the extensions: each one that shows something on the storefront needs a Hyvä-compatible version, and where none exists, we build it. Ahy is an official Hyvä partner and supplier.</p></div>
+    </details>
+    <details>
+      <summary>We&#x27;re still on Magento 1. Is it too late?</summary>
+      <div class="body"><p>No, but every month adds risk, because Magento 1 has had no official security patches since June 2020. Your data, customers and URLs can move to Magento 2 or another platform. We plan the move so search rankings and customer logins survive it.</p></div>
+    </details>
+    <details>
+      <summary>How much does Magento or Adobe Commerce development cost?</summary>
+      <div class="body"><p>It depends on four things: the edition, how many extensions and custom modules you run, which systems the store connects to, and the storefront you choose (Luma costs least, then Hyvä, PWA Studio and custom headless). We don&#x27;t guess. After an audit, we break the work into costed tasks using Function Point Analysis and share the numbers, so you can see what each part costs and choose what to do first.</p></div>
+    </details>
+    <details>
+      <summary>Should we hire a Magento team in the US or in India?</summary>
+      <div class="body"><p>A US team sits in your time zone. A team in India usually costs less, but you need overlap with your working day. We set it up so you get both: delivery from our team in Thane, India, sales in Long Valley, New Jersey, and US mornings covered every day.</p></div>
+    </details>
+    <details>
+      <summary>Do you work during US business hours?</summary>
+      <div class="body"><p>Our team covers US mornings every day, and the full US day on request and during critical deployments. Sales runs from our office in Long Valley, New Jersey; delivery runs from Thane, India.</p></div>
+    </details>
+    <details>
+      <summary>Do you work with merchants in India and Europe too?</summary>
+      <div class="body"><p>Yes. Our headquarters is in Thane, India, and we&#x27;ve worked with clients in the US and Europe since 2017.</p></div>
+    </details>
+    <details>
+      <summary>Can you take over a Magento store another team built?</summary>
+      <div class="body"><p>Yes. We audit the code, extensions and hosting, document what we find and fix what&#x27;s urgent first. Then we keep it running with planned upgrades and patches.</p></div>
+    </details>
+    <details>
+      <summary>Should we stay on Magento or move to Shopify?</summary>
+      <div class="body"><p>Stay on Magento if you need complex catalogs, B2B pricing, deep ERP integration or full control of the code. Move if your catalog is simple and Magento costs more to run than it earns you. We build on Shopify and WooCommerce too, so we&#x27;ll tell you which fits.</p></div>
+    </details>
+    <p class="small updated">Last updated December 21, 2026.</p>
   </div>
 </section>
 
-<section id="faq" aria-labelledby="faq-h">
-  <div class="wrap">
-    <span class="eyebrow">Questions merchants ask</span>
-    <h2 id="faq-h">Before you book a call</h2>
-    <div class="faq-list">
-      <details><summary>Is the Adobe Commerce license worth it for us?</summary><p>It is when you use what the license pays for: B2B company accounts, shared catalogs and quotes, Adobe's cloud hosting and support, and its search and merchandising tools. If you use few of them, Magento Open Source or Mage-OS may run the same store without the license. We look at what you use before recommending either.</p></details>
-      <details><summary>Can we move to Hyvä without rebuilding the whole store?</summary><p>Yes. Hyvä replaces the storefront theme, not your catalog, orders, customers or admin. The work is in the extensions: each one that shows something on the storefront needs a Hyvä-compatible version, and where none exists, we build it.</p></details>
-      <details><summary>We're still on Magento 1. Is it too late?</summary><p>No, but every month adds risk, because Magento 1 has had no official security patches since June 2020. Your data, customers and URLs can move to Magento 2 or another platform. We plan the move so search rankings and customer logins survive it.</p></details>
-      <details><summary>Do you work during US business hours?</summary><p>Our team covers US mornings every day, and the full US day on request and during critical deployments. Sales runs from our office in Long Valley, New Jersey; delivery runs from Thane, India.</p></details>
-      <details><summary>How much will our upgrade or project cost?</summary><p>After an audit, we break the work into costed tasks using Function Point Analysis and share the numbers with you, so you can see what each part costs and decide what to do first.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="cta" aria-labelledby="cta-h">
-  <div class="wrap">
-    <h2 id="cta-h">Tell us which Magento you run and what's bothering you.</h2>
+<section id="call">
+  <div class="col">
+    <h2>Tell us which Magento you run and what's bothering you.</h2>
     <p>A call with Harpreet. You'll leave knowing what to keep, what to fix and roughly what it costs.</p>
-    <a class="btn btn-primary" href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">Book a call</a>
+    <a class="btn" href="https://experts.ahycommerce.com/book/">Book a call</a>
   </div>
 </section>
-
 </main>
 
 <footer>
-  <div class="wrap">
-    <div><strong style="color:#fff">Ahy Consulting</strong>, commerce and AI systems partner. &copy; 2026</div>
-    <nav aria-label="Footer">
-      <a href="https://www.ahyconsulting.com/" target="_blank" rel="noopener">ahyconsulting.com</a>
-      <a href="https://www.ahyconsulting.com/hyva" target="_blank" rel="noopener">Hyvä</a>
-      <a href="https://stories.ahyconsulting.com/" target="_blank" rel="noopener">Stories</a>
-      <a href="/magento-cli-shortcuts/">Magento 2 CLI shortcuts</a>
-    </nav>
+  <div class="col">
+    <p>Ahy Consulting, commerce and AI systems partner. Thane, India and Long Valley, New Jersey.</p>
+    <p><a href="https://www.ahyconsulting.com/">ahyconsulting.com</a> &middot; <a href="https://www.ahyconsulting.com/hyva">Hyvä</a> &middot; <a href="https://stories.ahyconsulting.com/">Stories</a></p>
+    <p>&copy; 2026 Ahy Consulting</p>
   </div>
 </footer>
 
+<div class="bar" id="bar" aria-hidden="true"><a class="btn" href="https://experts.ahycommerce.com/book/" tabindex="-1">Book a call with Harpreet</a></div>
+
 <script>
-// Edition tabs
+// Phone call bar appears once the hero button has scrolled away
 (function(){
-  var tabs=[].slice.call(document.querySelectorAll('[role="tab"]'));
-  function select(t){
-    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
-  }
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){select(t)});
-    t.addEventListener('keydown',function(e){
-      var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;
-      if(n===null)return; n=(n+tabs.length)%tabs.length; tabs[n].focus(); select(tabs[n]); e.preventDefault();
-    });
-  });
-  if(location.hash){var m=document.getElementById('t-'+location.hash.slice(1));if(m)select(m);}
+  var bar=document.getElementById('bar'),cta=document.getElementById('hero-cta');
+  if(!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(e){
+    var off=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;
+    bar.classList.toggle('show',off);bar.setAttribute('aria-hidden',!off);
+    bar.firstChild.tabIndex=off?0:-1;
+  }).observe(cta);
 })();
 // YouTube loads only when played
 document.querySelector('#yt button').addEventListener('click',function(){

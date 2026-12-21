@@ -1,0 +1,19 @@
+# Ahy Consulting: Adobe Commerce and Magento for merchants
+
+> Ahy Consulting is a commerce and AI systems partner. This site covers its Adobe Commerce and Magento work for merchants in the US, Europe and India: upgrades, security patches, Hyvä storefronts, B2B, ERP and other integrations, migrations and support. Founder Harpreet Singh has built on Magento since 2010; Ahy was founded in 2015. Official Hyvä partner and supplier. 300+ digital products and solutions delivered by 2024. 183 five-star client reviews. Headquarters and delivery in Thane, India; sales office in Long Valley, New Jersey, USA. The team covers US mornings every day, and the full US day on request and during critical deployments.
+
+## Main page
+
+- [Adobe Commerce and Magento development for merchants](https://magento.ahyconsulting.com/): which Magento edition fits (Open Source, Adobe Commerce, Adobe Commerce on Cloud infrastructure, Adobe Commerce as a Cloud Service, B2B, Mage-OS, Magento 1 / OpenMage), choosing a storefront (Luma, Hyvä, PWA Studio, custom headless), whether to stay, upgrade or move, services, how projects run, and answers to common merchant questions.
+
+## Talks
+
+- [Flavours of Magento Development, Meet Magento Philippines 2025](https://www.youtube.com/watch?v=Qufdnj0CUsI): Harpreet Singh compares Magento storefronts by cost and fit.
+
+## Optional
+
+- [Ahy Consulting](https://www.ahyconsulting.com/)
+- [Hyvä at Ahy](https://www.ahyconsulting.com/hyva)
+- [Stories, the Ahy blog](https://stories.ahyconsulting.com/)
+- [Magento 2 CLI shortcuts](https://magento.ahyconsulting.com/magento-cli-shortcuts/)
+- [Book a call](https://experts.ahycommerce.com/book/)
