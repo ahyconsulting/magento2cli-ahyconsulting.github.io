@@ -12,129 +12,227 @@
 <meta property="og:url" content="https://magento.ahyconsulting.com/">
 <meta property="og:image" content="https://magento.ahyconsulting.com/assets/img/mmph-stage.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#11100e">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <style>
 :root{
-  --ink:#1b1a17; --soft:#55524b; --line:#dcd8cf; --paper:#fbfaf7; --tint:#f2efe8;
-  --accent:#c2410c; --accent-ink:#9a3409;
+  --night:#11100e; --night-2:#1c1a17; --night-line:#34302a; --on-night:#f4efe6; --on-night-soft:#b3aa9c;
+  --ink:#1b1a17; --soft:#5d5950; --line:#e3ddd2; --paper:#faf8f4; --white:#fff;
+  --gold:#c9a46a; --accent:#d4561a; --accent-ink:#a83f0d;
   --serif:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;padding-bottom:76px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;padding-bottom:78px}
 img,video{display:block;max-width:100%;height:auto}
-a{color:var(--ink);text-underline-offset:3px}
-a:hover{color:var(--accent-ink)}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0 0 .6em}
-h1{font-size:2.1rem;letter-spacing:-.01em}
-h2{font-size:1.55rem}
-h3{font-size:1.15rem}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;margin:0 0 .55em;letter-spacing:-.01em}
+h1{font-size:2.5rem}
+h2{font-size:1.9rem}
+h3{font-size:1.2rem}
 p,ul,ol{margin:0 0 1em}
 ul,ol{padding-left:1.2em}
 li{margin-bottom:.45em}
-.col{padding:0 20px;max-width:680px;margin:0 auto}
-section{padding:40px 0;border-top:1px solid var(--line)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);font-weight:600;margin:0 0 14px}
 .small{font-size:.9rem;color:var(--soft)}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
-
-/* header */
-header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:680px;margin:0 auto}
-.brand{font-weight:700;text-decoration:none}
-.brand span{font-weight:400;color:var(--soft)}
+section{padding:64px 0}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lead{font-size:1.1rem;color:var(--soft)}
 
 /* buttons */
-.btn{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 20px;border-radius:6px;font-size:1.05rem}
-.btn:hover{background:var(--accent-ink);color:#fff}
-.btn-note{text-align:center;margin-top:8px}
+.btn{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:999px;font-size:1.02rem;transition:background .15s}
+.btn:hover{background:var(--accent-ink)}
+.btn-ghost{display:block;text-align:center;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;border:1px solid var(--night-line);color:var(--on-night);margin-top:12px}
+.btn-ghost:hover{border-color:var(--on-night-soft)}
 
-/* hero */
-.hero{padding:20px 0 32px}
-.lede{font-size:1.15rem;color:var(--soft)}
-.hero-photo{margin:28px 0 0}
-.hero-photo img{width:100%}
-figcaption{font-size:.85rem;color:var(--soft);padding:8px 20px 0}
-.facts{list-style:none;padding:0;margin:22px 0 0;font-size:.95rem}
-.facts li{padding:9px 0;border-bottom:1px solid var(--line);margin:0}
-.facts li:first-child{border-top:1px solid var(--line)}
+/* header + hero */
+.top{background:var(--night);color:var(--on-night)}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;letter-spacing:.01em}
+.brand i{font-style:normal;color:var(--accent)}
+.brand small{font-family:var(--sans);font-size:.8rem;color:var(--on-night-soft);margin-left:8px;letter-spacing:.06em;text-transform:uppercase}
+header nav a{display:none}
+header nav a.call{display:inline-block}
+header .call{font-size:.92rem;font-weight:600;text-decoration:none;border:1px solid var(--night-line);padding:8px 16px;border-radius:999px}
+.hero{padding:28px 0 0}
+.hero .kicker{color:var(--gold)}
+.hero h1{color:#fff}
+.hero .lead{color:var(--on-night-soft)}
+.hero-photo{margin:36px -22px 0;position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 50%}
+.hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 14px;font-size:.82rem;color:#e8e1d5;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.trust{list-style:none;margin:0;padding:22px 0 30px;display:grid;gap:12px;font-size:.9rem;color:var(--on-night-soft)}
+.trust li{margin:0;padding-left:22px;position:relative}
+.trust li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border:1.5px solid var(--gold);border-radius:50%}
+.trust b{color:var(--on-night);font-weight:600}
 
-/* lists with bold lead */
-.plain{list-style:none;padding:0}
-.plain li{padding:12px 0;border-bottom:1px solid var(--line);margin:0}
-.plain li:last-child{border-bottom:0}
+/* numbers */
+.nums{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.nums div{padding:26px 14px 22px 0;border-bottom:1px solid var(--line)}
+.nums div:nth-child(odd){padding-right:16px;border-right:1px solid var(--line)}
+.nums div:nth-child(even){padding-left:16px}
+.nums b{display:block;font-family:var(--serif);font-weight:500;font-size:2.6rem;line-height:1;margin-bottom:8px}
+.nums span{font-size:.9rem;color:var(--soft);display:block}
+
+/* split heading / body */
+.split>.head{margin-bottom:28px}
+
+/* problem list */
+.probs{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.probs li{margin:0;padding:20px 0;border-top:1px solid var(--line)}
+.probs li:last-child{border-bottom:1px solid var(--line)}
+.probs b{display:block;font-family:var(--serif);font-weight:500;font-size:1.2rem;line-height:1.3;margin-bottom:6px}
+.probs span{color:var(--soft)}
 
 /* accordions */
-details{border-bottom:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);background:var(--white)}
+.alt details{background:var(--paper)}
 details:first-of-type{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:16px 32px 16px 0;position:relative;font-weight:600;font-size:1.05rem}
+summary{cursor:pointer;list-style:none;padding:20px 44px 20px 18px;position:relative;font-weight:600;font-size:1.05rem;line-height:1.4}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.5rem;font-weight:400;color:var(--soft)}
-details[open] summary::after{content:"\2212"}
-summary .sub{display:block;font-weight:400;font-size:.9rem;color:var(--soft)}
-details .body{padding:0 0 18px}
-details h3{font-family:var(--sans);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin:16px 0 4px}
+summary::after{content:"";position:absolute;right:18px;top:24px;width:9px;height:9px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);top:28px}
+summary .sub{display:block;font-weight:400;font-size:.9rem;color:var(--soft);margin-top:2px}
+details .body{padding:0 18px 22px}
+details h3{font-family:var(--sans);font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent-ink);margin:18px 0 4px;font-weight:600}
+#editions summary{font-family:var(--serif);font-weight:500;font-size:1.2rem}
+#editions summary .sub{font-family:var(--sans)}
 
-/* storefront comparison: stacked on phones, a table from 720px */
+/* storefront comparison: stacked on phones, a table from 760px */
 .cmp{width:100%;border-collapse:collapse}
 .cmp thead{display:none}
-.cmp tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
-.cmp tr:first-child{border-top:1px solid var(--line)}
-.cmp th[scope=row]{display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.15rem;font-weight:600;text-align:left}
-.cmp th[scope=row] b{font-family:var(--sans);font-size:.95rem;color:var(--accent-ink)}
-.cmp td{display:block;padding:2px 0}
-.cmp td::before{content:attr(data-label)": ";font-weight:600}
+.cmp tr{display:block;padding:18px;margin-bottom:12px;background:var(--white);border:1px solid var(--line);border-radius:10px}
+.cmp th[scope=row]{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-size:1.3rem;font-weight:500;text-align:left;margin-bottom:6px}
+.cmp th[scope=row] b{font-family:var(--sans);font-size:.95rem;color:var(--accent-ink);letter-spacing:.05em}
+.cmp td{display:block;padding:3px 0;font-size:.97rem}
+.cmp td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--soft);font-weight:600;margin-top:6px}
 .cmp td.cost{display:none}
+.note{margin-top:20px;padding:18px 20px;background:#fbf1e8;border-radius:10px;font-size:.97rem}
 
-/* media strip: swipe on phones */
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;margin:0 auto;max-width:680px;-webkit-overflow-scrolling:touch;scroll-padding:0 20px}
-.strip figure{flex:0 0 82%;margin:0;scroll-snap-align:start}
-.strip figcaption{padding:6px 0 0}
-.strip img,.strip video{width:100%;border-radius:4px}
-.strip .tall{flex-basis:56%}
+/* choices */
+.choices{display:grid;gap:14px}
+.choice{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.choice h3{margin-bottom:.35em}
+.choice p{margin:0;color:var(--soft)}
+.choice .when{color:var(--ink);font-weight:600;font-size:.95rem;margin-bottom:6px}
 
-.yt{position:relative;aspect-ratio:16/9;background:#000;margin:0 0 10px}
+/* services */
+.svc{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.svc li{margin:0;padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:38px 1fr;gap:4px 10px}
+.svc li::before{content:counter(s,decimal-leading-zero);counter-increment:s;font-family:var(--serif);color:var(--accent);font-size:1.05rem;padding-top:2px}
+.svc{counter-reset:s}
+.svc b{display:block;font-family:var(--serif);font-weight:500;font-size:1.2rem}
+.svc span{color:var(--soft)}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;counter-reset:st;display:grid;gap:0}
+.steps li{margin:0;padding:22px 0 22px 64px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:20px;width:42px;height:42px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-family:var(--serif);font-size:1.15rem}
+.steps b{display:block;font-family:var(--serif);font-weight:500;font-size:1.2rem}
+.steps span{color:var(--soft)}
+.case{margin-top:36px;padding:28px 24px;background:var(--night);color:var(--on-night);border-radius:14px}
+.case b.big{display:block;font-family:var(--serif);font-weight:500;font-size:3.4rem;line-height:1;color:var(--gold);margin-bottom:12px}
+.case p{margin:0;color:var(--on-night-soft)}
+.case strong{color:var(--on-night)}
+
+/* stage */
+.dark{background:var(--night);color:var(--on-night)}
+.dark .kicker{color:var(--gold)}
+.dark .lead{color:var(--on-night-soft)}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;margin:8px 0 10px}
 .yt button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
-.yt img{width:100%;height:100%;object-fit:cover;opacity:.85}
-.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--accent);color:#fff;font-weight:600;padding:12px 20px;border-radius:6px;font-size:1rem;white-space:nowrap}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.8;transition:opacity .2s}
+.yt button:hover img{opacity:.95}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.yt .play::before{content:"";margin-left:5px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.yt .label{display:none;position:absolute;left:16px;bottom:14px;right:16px;color:#fff;font-size:.9rem;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.8)}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dark a{color:var(--on-night)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;padding:20px 22px 6px;margin:0 -22px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 80%;margin:0;scroll-snap-align:start}
+.strip .tall{flex-basis:52%}
+.strip img,.strip video{width:100%;border-radius:10px}
+.strip figcaption{font-size:.82rem;color:var(--soft);padding-top:8px}
+.dark .strip figcaption{color:var(--on-night-soft)}
 
-blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent)}
-.updated{margin-top:24px}
+/* team */
+.hours{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:0}
+.hours li{margin:0;padding:16px 0;border-top:1px solid var(--line)}
+.hours b{display:block;font-family:var(--serif);font-weight:500;font-size:1.15rem}
+.hours span{color:var(--soft)}
 
-footer{padding:32px 0 24px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
-footer a{color:var(--soft)}
+/* cta */
+.cta{background:var(--night);color:var(--on-night);overflow:hidden}
+.cta .wrap{display:grid;gap:28px}
+.cta h2{color:#fff;font-size:2.1rem}
+.cta p{color:var(--on-night-soft)}
+.cta img{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover}
 
-/* sticky call bar on phones */
-.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,247,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .2s}
+footer{background:var(--night);color:var(--on-night-soft);font-size:.88rem;padding:28px 0 32px;border-top:1px solid var(--night-line)}
+footer a{color:var(--on-night-soft)}
+footer p{margin:0 0 6px}
+
+/* phone call bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(17,16,14,.96);transform:translateY(110%);transition:transform .25s}
 .bar.show{transform:none}
+.bar .btn{padding:14px}
 
-@media (min-width:720px){
+@media (min-width:760px){
   body{font-size:18px;padding-bottom:0}
-  h1{font-size:2.9rem}
-  h2{font-size:1.9rem}
-  .hero{padding:40px 0 48px}
-  .btn{display:inline-block}
-  .btn-note{text-align:left}
-  .hero-photo{max-width:980px;margin:40px auto 0}
-  figcaption{padding:8px 0 0}
-  section{padding:56px 0}
-  .bar{display:none}
+  .wrap{padding:0 40px}
+  h1{font-size:3.9rem}
+  h2{font-size:2.5rem}
+  section{padding:100px 0}
+  header{padding:22px 0}
+  header nav{display:flex;gap:28px;align-items:center}
+  header nav a{display:inline;font-size:.92rem;color:var(--on-night-soft);text-decoration:none}
+  header nav a:hover{color:#fff}
+  header nav a.call{color:var(--on-night)}
+  .btn,.btn-ghost{display:inline-block}
+  .btn-ghost{margin:0 0 0 12px}
+  .hero{padding:56px 0 0;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+  .hero .lead{font-size:1.2rem;max-width:34em}
+  .hero-photo{margin:0}
+  .hero-photo img{border-radius:14px;aspect-ratio:4/5;object-position:58% 50%}
+  .hero-photo figcaption{border-radius:0 0 14px 14px;padding:40px 18px 14px}
+  .trust{grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 0 48px;margin-top:48px;border-top:1px solid var(--night-line)}
+  .nums{grid-template-columns:repeat(4,1fr);border-top:0}
+  .nums div,.nums div:nth-child(odd),.nums div:nth-child(even){padding:40px 28px;border:0;border-right:1px solid var(--line)}
+  .nums div:first-child{padding-left:0}
+  .nums div:last-child{border-right:0}
+  .nums b{font-size:3.6rem}
+  .split{display:grid;grid-template-columns:360px 1fr;gap:72px;align-items:start}
+  .split>.head{position:sticky;top:32px;margin:0}
   .cmp thead{display:table-header-group}
-  .cmp tr{display:table-row;border:0}
-  .cmp tr:first-child{border:0}
-  .cmp th,.cmp td{display:table-cell;padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-size:1rem}
-  .cmp thead th{font-size:.85rem;color:var(--soft);font-weight:600}
-  .cmp th[scope=row]{display:table-cell;font-size:1.05rem}
+  .cmp tr{display:table-row;border:0;background:none}
+  .cmp th,.cmp td{display:table-cell;padding:18px 16px 18px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-size:1rem}
+  .cmp thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--soft);font-weight:600;padding-top:0}
+  .cmp th[scope=row]{display:table-cell;font-size:1.25rem}
   .cmp th[scope=row] b{display:none}
   .cmp td::before{content:none}
-  .cmp td.cost{display:table-cell;white-space:nowrap}
-  .strip{max-width:980px;overflow:visible;display:grid;grid-template-columns:repeat(3,1fr)}
+  .cmp td.cost{display:table-cell;white-space:nowrap;color:var(--accent-ink);font-weight:600;letter-spacing:.05em}
+  .choices{grid-template-columns:1fr 1fr;gap:18px}
+  .choice{padding:28px}
+  .svc{grid-template-columns:1fr 1fr;column-gap:40px}
+  .case{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;padding:36px 40px}
+  .case b.big{font-size:4.6rem;margin:0}
+  .stage{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:center}
+  .strip{display:grid;grid-template-columns:.62fr 1fr 1fr;gap:18px;overflow:visible;margin:40px 0 0;padding:0;align-items:start}
   .strip figure,.strip .tall{flex:none}
-  .two{columns:2;column-gap:40px}
-  .two li{break-inside:avoid}
+  .team-strip{grid-template-columns:.75fr 1.3fr .75fr}
+  .hours{grid-template-columns:repeat(3,1fr);gap:32px}
+  .hours li{border-top:2px solid var(--ink)}
+  .cta .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}
+  .cta h2{font-size:2.9rem}
+  .yt .label{display:block}
+  .bar{display:none}
 }
-@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">
 {
@@ -183,53 +281,77 @@ footer a{color:var(--soft)}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
-  <a class="brand" href="/">Ahy Consulting <span>/ Magento</span></a>
-  <a href="https://experts.ahycommerce.com/book/">Book a call</a>
-</header>
 
-<main id="main">
-<div class="hero">
-  <div class="col">
-    <h1>Run your Magento store like a business decision, not a tech project.</h1>
-    <p class="lede">Open Source, Adobe Commerce, Adobe's new cloud service or still Magento 1: whichever you run, you need three answers. What to keep, what to fix and what it will cost. We give you those in plain numbers, then do the work.</p>
-    <a class="btn" id="hero-cta" href="https://experts.ahycommerce.com/book/">Book a call with Harpreet</a>
-    <p class="btn-note small">Harpreet has built on Magento since 2010 and founded Ahy in 2015.</p>
-  </div>
-  <figure class="hero-photo">
-    <img src="assets/img/mmph-stage.webp" width="1600" height="1066" alt="Harpreet Singh on stage at Meet Magento Philippines 2025, presenting Flavours of Magento Development" fetchpriority="high">
-    <figcaption>Harpreet Singh at Meet Magento Philippines 2025.</figcaption>
-  </figure>
-  <div class="col">
-    <ul class="facts">
-      <li><b>Since 2010</b> on Magento</li>
-      <li><b>300+</b> digital products and solutions delivered by 2024</li>
-      <li><b>183</b> five-star client reviews</li>
+<div class="top">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">Ahy<i>.</i><small>Magento</small></a>
+      <nav aria-label="Main">
+        <a href="#editions">Editions</a>
+        <a href="#services">Services</a>
+        <a href="#stage">On stage</a>
+        <a href="#faq">Questions</a>
+        <a class="call" href="https://experts.ahycommerce.com/book/">Book a call</a>
+      </nav>
+    </header>
+    <div class="hero">
+      <div>
+        <p class="kicker">Adobe Commerce and Magento, since 2010</p>
+        <h1>Run your Magento store like a business decision, not a tech project.</h1>
+        <p class="lead">Open Source, Adobe Commerce, Adobe's new cloud service or still Magento 1: whichever you run, you need three answers. What to keep, what to fix and what it will cost. We give you those in plain numbers, then do the work.</p>
+        <a class="btn" id="hero-cta" href="https://experts.ahycommerce.com/book/">Book a call with Harpreet</a><a class="btn-ghost" href="#editions">Find your Magento</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/img/mmph-stage.webp" width="1600" height="1066" alt="Harpreet Singh on stage at Meet Magento Philippines 2025, presenting Flavours of Magento Development" fetchpriority="high">
+        <figcaption>Harpreet Singh, founder, on stage at Meet Magento Philippines 2025</figcaption>
+      </figure>
+    </div>
+    <ul class="trust">
       <li><b>Official Hyvä partner</b> and supplier</li>
-      <li><b>US mornings</b> covered every day, from Thane, India and Long Valley, New Jersey</li>
+      <li><b>Speaker,</b> Meet Magento Philippines 2025</li>
+      <li><b>Main stage and panel,</b> Meet Magento India 2026</li>
+      <li><b>US mornings covered</b> from Thane, India and Long Valley, NJ</li>
     </ul>
   </div>
 </div>
 
+<main id="main">
+<div class="wrap">
+  <div class="nums">
+    <div><b>2010</b><span>Harpreet started building on Magento. Ahy followed in 2015.</span></div>
+    <div><b>300+</b><span>digital products and solutions delivered by 2024</span></div>
+    <div><b>183</b><span>five-star client reviews</span></div>
+    <div><b>234%</b><span>call center efficiency gain for NoblePlus, after we connected Magento to their call system</span></div>
+  </div>
+</div>
+
 <section id="why">
-  <div class="col">
-    <h2>Why do merchants call us?</h2>
-    <p>Sixteen years in, few Magento problems are new to us. These are the ones that cost merchants the most while they wait.</p>
-    <ul class="plain">
-      <li><b>You've skipped upgrades because the last one broke checkout.</b> Now you're several versions behind, security patches pile up and every month makes the jump bigger.</li>
-      <li><b>Your Adobe Commerce renewal is coming up.</b> And nobody can tell you which licensed features the store uses, or whether the price still earns its keep.</li>
-      <li><b>Mobile pages are slow and paid traffic bounces.</b> You're paying for clicks that leave before the product page finishes loading.</li>
-      <li><b>The store, the ERP and the warehouse disagree.</b> Stock, prices and order status drift apart, and your team fixes it by hand every morning.</li>
-      <li><b>B2B buyers still email their orders,</b> because the portal can't show their contract pricing, approvals or reorder lists.</li>
-      <li><b>The people who built it are gone.</b> Dozens of extensions, custom code nobody documented and a fear of touching anything before peak season.</li>
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">Sound familiar?</p>
+      <h2>Why do merchants call us?</h2>
+      <p class="lead">Sixteen years in, few Magento problems are new to us. These are the ones that cost merchants the most while they wait.</p>
+    </div>
+    <ul class="probs">
+      <li><b>You've skipped upgrades because the last one broke checkout.</b><span>Now you're several versions behind, security patches pile up and every month makes the jump bigger.</span></li>
+      <li><b>Your Adobe Commerce renewal is coming up.</b><span>And nobody can tell you which licensed features the store uses, or whether the price still earns its keep.</span></li>
+      <li><b>Mobile pages are slow and paid traffic bounces.</b><span>You're paying for clicks that leave before the product page finishes loading.</span></li>
+      <li><b>The store, the ERP and the warehouse disagree.</b><span>Stock, prices and order status drift apart, and your team fixes it by hand every morning.</span></li>
+      <li><b>B2B buyers still email their orders.</b><span>Because the portal can't show their contract pricing, approvals or reorder lists.</span></li>
+      <li><b>The people who built it are gone.</b><span>Dozens of extensions, custom code nobody documented and a fear of touching anything before peak season.</span></li>
     </ul>
   </div>
 </section>
 
-<section id="editions">
-  <div class="col">
-    <h2>Which Magento are you running?</h2>
-    <p>"Magento" now covers seven products with different costs, owners and upgrade paths. Open yours.</p>
+<section id="editions" class="alt">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">Every flavour of Magento</p>
+      <h2>Which Magento are you running?</h2>
+      <p class="lead">"Magento" now covers seven products with different costs, owners and upgrade paths. Open yours to see what it means for you and what we'd do.</p>
+    </div>
+    <div>
+
     <details id="magento-open-source" open>
       <summary>Magento Open Source<span class="sub">Free. You own the code and the hosting.</span></summary>
       <div class="body">
@@ -293,124 +415,166 @@ footer a{color:var(--soft)}
         <h3>What we'd do</h3><ul><li>Secure the store now, with OpenMage if needed</li><li>Move products, customers, orders and URLs to Magento 2, or another platform if that suits you better</li><li>Keep search rankings and customer logins through the move</li></ul>
       </div>
     </details>
+    </div>
   </div>
 </section>
 
 <section id="storefront">
-  <div class="col">
-    <h2>Which Magento storefront should you choose?</h2>
-    <p>The storefront decides how fast your pages load and what every change costs. This is the short version of the comparison Harpreet presented at Meet Magento Philippines 2025.</p>
-    <table class="cmp">
-      <thead><tr><th scope="col">Storefront</th><th scope="col">What it is</th><th scope="col">Good for</th><th scope="col">Cost to build</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Luma <b>$</b></th><td data-label="What it is">Magento's original theme</td><td data-label="Good for">Stores that need every extension to work and don't compete on speed</td><td class="cost">$</td></tr>
-        <tr><th scope="row">Hyvä <b>$$</b></th><td data-label="What it is">A light theme built on Tailwind CSS and Alpine.js</td><td data-label="Good for">Most stores: much faster pages at a moderate cost, same Magento admin</td><td class="cost">$$</td></tr>
-        <tr><th scope="row">PWA Studio <b>$$$</b></th><td data-label="What it is">Adobe's React storefront over GraphQL</td><td data-label="Good for">Stores that want an app-like feel and have a React team</td><td class="cost">$$$</td></tr>
-        <tr><th scope="row">Custom headless <b>$$$$</b></th><td data-label="What it is">Your own front end (Next.js, Vue and others) on Magento's APIs</td><td data-label="Good for">Brands that need full design freedom and can fund it</td><td class="cost">$$$$</td></tr>
-      </tbody>
-    </table>
-    <p style="margin-top:1em">Our honest take from the same talk: Hyvä is fast, but if you run hundreds of extensions, some won't have Hyvä versions yet. We check every one before you commit, and build the ones that are missing.</p>
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">The part your customers see</p>
+      <h2>Which Magento storefront should you choose?</h2>
+      <p class="lead">The storefront decides how fast your pages load and what every change costs. This is the short version of the comparison Harpreet presented at Meet Magento Philippines 2025.</p>
+    </div>
+    <div>
+      <table class="cmp">
+        <thead><tr><th scope="col">Storefront</th><th scope="col">What it is</th><th scope="col">Good for</th><th scope="col">Cost to build</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Luma <b>$</b></th><td data-label="What it is">Magento's original theme</td><td data-label="Good for">Stores that need every extension to work and don't compete on speed</td><td class="cost">$</td></tr>
+          <tr><th scope="row">Hyvä <b>$$</b></th><td data-label="What it is">A light theme built on Tailwind CSS and Alpine.js</td><td data-label="Good for">Most stores: much faster pages at a moderate cost, same Magento admin</td><td class="cost">$$</td></tr>
+          <tr><th scope="row">PWA Studio <b>$$$</b></th><td data-label="What it is">Adobe's React storefront over GraphQL</td><td data-label="Good for">Stores that want an app-like feel and have a React team</td><td class="cost">$$$</td></tr>
+          <tr><th scope="row">Custom headless <b>$$$$</b></th><td data-label="What it is">Your own front end (Next.js, Vue and others) on Magento's APIs</td><td data-label="Good for">Brands that need full design freedom and can fund it</td><td class="cost">$$$$</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><b>Our honest take from the same talk:</b> Hyvä is fast, but if you run hundreds of extensions, some won't have Hyvä versions yet. We check every one before you commit, and build the ones that are missing.</p>
+    </div>
   </div>
 </section>
 
-<section id="decide">
-  <div class="col">
-    <h2>Should you stay on Magento, upgrade or move?</h2>
-    <p>The advice we'd give if it were our money.</p>
-    <ul class="plain">
-      <li><b>Stay and upgrade</b> if the store works and the problems are speed or old code. Upgrade, clear out unused extensions and move to Hyvä. It's the cheapest way to a faster, safer store.</li>
-      <li><b>Stay on Adobe Commerce</b> if you use B2B, staging or Adobe's cloud every week. Then the license pays for itself, and our job is to make sure those features are switched on and connected.</li>
-      <li><b>Move to Open Source or Mage-OS</b> if you pay a license for features you don't use. Same store, minus the license. We map what you'd lose before you decide.</li>
-      <li><b>Leave Magento</b> if your catalog is simple and Magento is more than you need. We'll say so. We build on Shopify and WooCommerce too, so we don't need you to stay.</li>
-    </ul>
+<section id="decide" class="alt">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">The advice we'd give if it were our money</p>
+      <h2>Should you stay on Magento, upgrade or move?</h2>
+      <p class="lead">We build on Shopify and WooCommerce too, so we don't need you to stay on Magento. That's why you can trust the answer.</p>
+    </div>
+    <div class="choices">
+      <div class="choice"><h3>Stay and upgrade</h3><p class="when">If the store works and the problems are speed or old code.</p><p>Upgrade, clear out unused extensions and move to Hyvä. It's the cheapest way to a faster, safer store.</p></div>
+      <div class="choice"><h3>Stay on Adobe Commerce</h3><p class="when">If you use B2B, staging or Adobe's cloud every week.</p><p>Then the license pays for itself. Our job is to make sure those features are switched on and connected.</p></div>
+      <div class="choice"><h3>Move to Open Source or Mage-OS</h3><p class="when">If you pay a license for features you don't use.</p><p>Same store, minus the license. We map what you'd lose before you decide.</p></div>
+      <div class="choice"><h3>Leave Magento</h3><p class="when">If your catalog is simple and Magento is more than you need.</p><p>We'll say so, and move you to Shopify or WooCommerce with your data and rankings intact.</p></div>
+    </div>
   </div>
 </section>
 
 <section id="services">
-  <div class="col">
-    <h2>What do we do for Magento stores?</h2>
-    <p>One team for upgrades, integrations and the night it breaks.</p>
-    <ul class="two">
-      <li><b>Upgrades and security patches,</b> tested on staging and released with a rollback ready.</li>
-      <li><b>Speed and Hyvä:</b> Hyvä storefronts, Core Web Vitals, caching and search tuned for peak days.</li>
-      <li><b>Migrations:</b> Magento 1 to 2, Open Source to Adobe Commerce and back, to Adobe's cloud service, or off another platform.</li>
-      <li><b>B2B commerce:</b> company accounts, contract pricing, quotes, approvals and quick reorder.</li>
-      <li><b>Integrations:</b> ERP, PIM, order management, CRM, payments, tax and shipping, over REST and GraphQL.</li>
-      <li><b>Headless and custom builds:</b> PWA Studio, Next.js or Vue front ends, and extensions built for your process.</li>
-      <li><b>AI in your store:</b> product discovery, recommendations and demand prediction, with a person approving the decisions that matter.</li>
-      <li><b>Audits, rescue and support:</b> taking over stores others built, documenting them and keeping them running.</li>
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">What we do</p>
+      <h2>What do we do for Magento stores?</h2>
+      <p class="lead">One team for upgrades, integrations and the night it breaks.</p>
+    </div>
+    <ul class="svc">
+      <li><div><b>Upgrades and security patches</b><span>Tested on staging and released with a rollback ready.</span></div></li>
+      <li><div><b>Speed and Hyvä</b><span>Hyvä storefronts, Core Web Vitals, caching and search tuned for peak days.</span></div></li>
+      <li><div><b>Migrations</b><span>Magento 1 to 2, Open Source to Adobe Commerce and back, to Adobe's cloud service, or off another platform.</span></div></li>
+      <li><div><b>B2B commerce</b><span>Company accounts, contract pricing, quotes, approvals and quick reorder.</span></div></li>
+      <li><div><b>Integrations</b><span>ERP, PIM, order management, CRM, payments, tax and shipping, over REST and GraphQL.</span></div></li>
+      <li><div><b>Headless and custom builds</b><span>PWA Studio, Next.js or Vue front ends, and extensions built for your process.</span></div></li>
+      <li><div><b>AI in your store</b><span>Product discovery, recommendations and demand prediction, with a person approving the decisions that matter.</span></div></li>
+      <li><div><b>Audits, rescue and support</b><span>Taking over stores others built, documenting them and keeping them running.</span></div></li>
     </ul>
   </div>
 </section>
 
-<section id="how">
-  <div class="col">
-    <h2>How does a project with us run?</h2>
-    <ol>
-      <li><b>Audit.</b> We read the code, extensions, hosting and analytics, and tell you what's costing you money.</li>
-      <li><b>Costed plan.</b> The work is broken into costed tasks with Function Point Analysis and the numbers are shared with you, so you choose what to do first.</li>
-      <li><b>Small releases.</b> Each one tested on staging and shipped with a rollback ready. No big-bang launches.</li>
-      <li><b>Run.</b> Monitoring, patches and fixes, with our team on during US mornings and through your launches.</li>
-    </ol>
-    <h3 style="margin-top:1.6em">One result</h3>
-    <blockquote>
-      <p><b>NoblePlus</b>, a pharmacy and skincare group, moved off a legacy platform to Magento with its ERP and CRM connected. We integrated the Magento backend with their Knowlarity call system, and call center efficiency rose by <b>234%</b>.</p>
-    </blockquote>
+<section id="how" class="alt">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">How it works</p>
+      <h2>How does a project with us run?</h2>
+      <p class="lead">You see the numbers before you commit.</p>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><b>Audit</b><span>We read the code, extensions, hosting and analytics, and tell you what's costing you money.</span></li>
+        <li><b>Costed plan</b><span>The work is broken into costed tasks with Function Point Analysis and the numbers are shared with you, so you choose what to do first.</span></li>
+        <li><b>Small releases</b><span>Each one tested on staging and shipped with a rollback ready. No big-bang launches.</span></li>
+        <li><b>Run</b><span>Monitoring, patches and fixes, with our team on during US mornings and through your launches.</span></li>
+      </ol>
+      <div class="case">
+        <b class="big">234%</b>
+        <p><strong>NoblePlus</strong>, a pharmacy and skincare group, moved off a legacy platform to Magento with its ERP and CRM connected. We integrated the Magento backend with their Knowlarity call system, and call center efficiency rose by 234%.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="stage">
-  <div class="col">
-    <h2>Where have we talked about Magento?</h2>
-    <p>At Meet Magento Philippines 2025, Harpreet's talk <i>Flavours of Magento Development</i> compared Luma, Hyvä, PWA Studio and custom headless by what each costs and what it's good for. In 2026 Harpreet was on the main stage and a panel at Meet Magento India in Ahmedabad.</p>
-    <div class="yt" id="yt">
-      <button type="button" aria-label="Play Flavours of Magento Development, Meet Magento Philippines 2025">
-        <img src="assets/img/mmph-flavours.webp" width="1600" height="1066" alt="" loading="lazy">
-        <span class="play">Play the talk (14 min)</span>
-      </button>
+<section id="stage" class="dark">
+  <div class="wrap">
+    <div class="stage">
+      <div>
+        <p class="kicker">On stage</p>
+        <h2>Where have we talked about Magento?</h2>
+        <p class="lead">At Meet Magento Philippines 2025, Harpreet's talk <i>Flavours of Magento Development</i> compared Luma, Hyvä, PWA Studio and custom headless by what each costs and what it's good for. In 2026 Harpreet was on the main stage and a panel at Meet Magento India in Ahmedabad.</p>
+        <p class="small"><a href="https://www.youtube.com/watch?v=Qufdnj0CUsI">Watch on YouTube</a></p>
+      </div>
+      <div class="yt" id="yt">
+        <button type="button" aria-label="Play Flavours of Magento Development, Meet Magento Philippines 2025">
+          <img src="assets/img/mmph-flavours.webp" width="1600" height="1066" alt="" loading="lazy">
+          <span class="play"></span>
+          <span class="label">Flavours of Magento Development, Meet Magento Philippines 2025 (14 min)</span>
+        </button>
+      </div>
     </div>
-    <p class="small"><a href="https://www.youtube.com/watch?v=Qufdnj0CUsI">Watch on YouTube</a></p>
-  </div>
-  <div class="strip" aria-label="Meet Magento India 2026">
-    <figure class="tall">
-      <video src="assets/video/mmin-stage.mp4" poster="assets/video/mmin-stage-poster.webp" width="540" height="960" controls muted playsinline preload="none"></video>
-      <figcaption>Main stage, Meet Magento India 2026</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/img/mmin-panel.webp" width="1600" height="1068" alt="Harpreet speaking on a panel at Meet Magento India 2026" loading="lazy">
-      <figcaption>Panel, Meet Magento India 2026</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/img/mmin-stage.webp" width="1600" height="1065" alt="Harpreet on stage at Meet Magento India 2026" loading="lazy">
-      <figcaption>On stage, Meet Magento India 2026</figcaption>
-    </figure>
+    <div class="strip" aria-label="Meet Magento India 2026">
+      <figure class="tall">
+        <video src="assets/video/mmin-stage.mp4" poster="assets/video/mmin-stage-poster.webp" width="540" height="960" controls muted playsinline preload="none"></video>
+        <figcaption>Main stage, Meet Magento India 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mmin-panel.webp" width="1600" height="1068" alt="Harpreet speaking on a panel at Meet Magento India 2026" loading="lazy">
+        <figcaption>Panel, Meet Magento India 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mmin-stage.webp" width="1600" height="1065" alt="Harpreet on stage at Meet Magento India 2026" loading="lazy">
+        <figcaption>On stage, Meet Magento India 2026</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
 <section id="team">
-  <div class="col">
-    <h2>Who works on your store?</h2>
-    <p>Engineers who know Magento's internals, working the hours your business runs. Delivery runs from our headquarters in Thane, India. Sales runs from Long Valley, New Jersey. The team covers US mornings every day, and the full US day on request and during critical deployments.</p>
-  </div>
-  <div class="strip" aria-label="The Ahy team">
-    <figure class="tall">
-      <img src="assets/img/team-thane.webp" width="1050" height="1400" alt="The Ahy team around a meeting table" loading="lazy">
-      <figcaption>The team in Thane</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/img/team-office.webp" width="1600" height="1200" alt="The Ahy team celebrating in the office" loading="lazy">
-      <figcaption>In the office</figcaption>
-    </figure>
-    <figure class="tall">
-      <img src="assets/img/early-days.webp" width="750" height="1000" alt="An Ahy developer at work in 2017" loading="lazy">
-      <figcaption>2017, early days</figcaption>
-    </figure>
+  <div class="wrap">
+    <div class="split">
+      <div class="head">
+        <p class="kicker">The people on your store</p>
+        <h2>Who works on your store?</h2>
+      </div>
+      <div>
+        <p class="lead">Engineers who know Magento's internals, working the hours your business runs.</p>
+        <ul class="hours">
+          <li><b>US mornings, every day</b><span>The full US day on request.</span></li>
+          <li><b>On call for launches</b><span>Critical deployments and peak season get the full US shift.</span></li>
+          <li><b>Thane and New Jersey</b><span>Delivery from our headquarters in Thane, India. Sales from Long Valley, New Jersey.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="strip team-strip" aria-label="The Ahy team">
+      <figure class="tall">
+        <img src="assets/img/team-thane.webp" width="1050" height="1400" alt="The Ahy team around a meeting table" loading="lazy">
+        <figcaption>The team in Thane</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/team-office.webp" width="1600" height="1200" alt="The Ahy team celebrating in the office" loading="lazy">
+        <figcaption>In the office</figcaption>
+      </figure>
+      <figure class="tall">
+        <img src="assets/img/early-days.webp" width="750" height="1000" alt="An Ahy developer at work in 2017" loading="lazy">
+        <figcaption>2017, early days</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
-<section id="faq">
-  <div class="col">
-    <h2>Questions merchants ask us</h2>
+<section id="faq" class="alt">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kicker">Before you book a call</p>
+      <h2>Questions merchants ask us</h2>
+      <p class="small">Last updated December 21, 2026.</p>
+    </div>
+    <div>
+
     <details>
       <summary>What does an Adobe Commerce or Magento development partner do for a merchant?</summary>
       <div class="body"><p>We keep the store upgraded and patched, make it faster, connect it to your ERP and other systems, and build the features your buyers need. Before any of that, we audit the store and give you a costed plan, so you decide what&#x27;s worth doing.</p></div>
@@ -463,24 +627,27 @@ footer a{color:var(--soft)}
       <summary>Should we stay on Magento or move to Shopify?</summary>
       <div class="body"><p>Stay on Magento if you need complex catalogs, B2B pricing, deep ERP integration or full control of the code. Move if your catalog is simple and Magento costs more to run than it earns you. We build on Shopify and WooCommerce too, so we&#x27;ll tell you which fits.</p></div>
     </details>
-    <p class="small updated">Last updated December 21, 2026.</p>
+    </div>
   </div>
 </section>
 
-<section id="call">
-  <div class="col">
-    <h2>Tell us which Magento you run and what's bothering you.</h2>
-    <p>A call with Harpreet. You'll leave knowing what to keep, what to fix and roughly what it costs.</p>
-    <a class="btn" href="https://experts.ahycommerce.com/book/">Book a call</a>
+<section id="call" class="cta">
+  <div class="wrap">
+    <div>
+      <p class="kicker" style="color:var(--gold)">Talk to the founder</p>
+      <h2>Tell us which Magento you run and what's bothering you.</h2>
+      <p class="lead">A call with Harpreet. You'll leave knowing what to keep, what to fix and roughly what it costs.</p>
+      <a class="btn" href="https://experts.ahycommerce.com/book/">Book a call with Harpreet</a>
+    </div>
+    <img src="assets/img/mmin-speaker.webp" width="1200" height="800" alt="Harpreet Singh at Meet Magento India 2026" loading="lazy">
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="col">
+  <div class="wrap">
     <p>Ahy Consulting, commerce and AI systems partner. Thane, India and Long Valley, New Jersey.</p>
-    <p><a href="https://www.ahyconsulting.com/">ahyconsulting.com</a> &middot; <a href="https://www.ahyconsulting.com/hyva">Hyvä</a> &middot; <a href="https://stories.ahyconsulting.com/">Stories</a></p>
-    <p>&copy; 2026 Ahy Consulting</p>
+    <p><a href="https://www.ahyconsulting.com/">ahyconsulting.com</a> &middot; <a href="https://www.ahyconsulting.com/hyva">Hyvä</a> &middot; <a href="https://stories.ahyconsulting.com/">Stories</a> &middot; &copy; 2026 Ahy Consulting</p>
   </div>
 </footer>
 
